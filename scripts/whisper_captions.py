@@ -105,7 +105,7 @@ def burn_ass(video_path: Path, ass_path: Path, out_video: Path) -> None:
         "ffmpeg", "-y",
         "-i", str(video_path),
         "-vf", f"ass='{ass_escaped}'",
-        "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p",
+        "-c:v", "libx264", "-crf", "17", "-preset", "fast", "-pix_fmt", "yuv420p",
         "-c:a", "copy",
         str(out_video),
     ]

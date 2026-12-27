@@ -119,4 +119,5 @@ Every episode MUST be packaged using **all three discovery layers**:
 
 | EP # | Date | Episode Slug | Activity / Biome | Prey / Dish | Recurring Sidekicks / Props | Buffer Post IDs (YT / TT / FB) | 48h Performance & Key Learning |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| *00* | *2026-12-27* | *brand-foundation* | *Character Bible & Branding* | *Signature Silver-Chain Orange Cat* | *Chunky silver chain, cast-iron skillet, bamboo rod* | *Setup complete* | *Baseline brand identity & 7-pillar pipeline initialized* |
+| *00* | *2026-12-27* | *brand-foundation* | *Character Bible & Branding* | *Signature Dollar-Sign (`$`) Orange Cat* | *Chunky `$` silver chain, cast-iron skillet, bamboo rod* | *Setup complete* | *Baseline brand identity, `$` chain lock & 7-pillar pipeline initialized* |
+| **01** | **2026-12-27** | `ep01-giant-river-fish-feast` | Misty Golden-Hour Pine Forest River & Campfire | Giant River Salmon → Crispy Campfire Feast | Bamboo fishing rod, cast-iron skillet, `$` silver chain | Ready for Buffer approval (`YT 1:30 PM PT`, `FB 7:30 AM PT`, `TT 8:30 PM PKT`) | 4×8s Veo 3.1 HD chained via `flow-frame-to-video`, 1080×1920 30fps `-14 LUFS`, English-only `"Whoa! Giant fish!" / "Yes! Dinner time!" / "Mmm, so crispy!" / "Wait... another one?!"` seamless loop! |
