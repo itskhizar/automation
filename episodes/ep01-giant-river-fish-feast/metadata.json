@@ -1,65 +1,70 @@
 {
   "episode": "EP 1",
   "slug": "ep01-giant-river-fish-feast",
-  "title_internal": "Orange Cat Catches Giant River Fish & Cooks Campfire Feast",
+  "title_internal": "Ginger Cat Catches Giant River Fish & Cooks Campfire Feast",
   "language": "en-US",
-  "target_mode": "usa + global-english (YT & FB) / pakistan-local (TikTok)",
+  "buffer_video_asset_id": "6b30ed378ecc7cccc5612217",
+  "thumbnails": {
+    "vertical_9x16_canva": "https://www.canva.com/M/MAHe6sLIW0s?utm_source=OC-AZb1vOWcedZR&utm_campaign=agent_connector_create_image_asset_opened",
+    "landscape_16x9_canva": "https://www.canva.com/M/MAHe6udS1_Q?utm_source=OC-AZb1vOWcedZR&utm_campaign=agent_connector_create_image_asset_opened",
+    "buffer_video_frame_offset_ms": 1350
+  },
   "live_researched_keywords": {
-    "primary": "orange cat cooking",
+    "primary": "ginger cat",
     "secondary": [
-      "cat chef cooking",
+      "orange cat cooking",
+      "cat chef",
       "cat catching fish in the river",
       "3d cat cartoon shorts",
       "cat cooking asmr",
-      "funny cat cartoon",
-      "orange cat story"
+      "funny cat story",
+      "ginger cat story"
     ]
   },
   "youtube": {
     "channelId": "6b30bb53ff36e1dda2f6d3fa",
     "timezone": "America/Los_Angeles",
-    "recommended_dueAt": "2026-12-27T13:30:00-08:00",
-    "recommended_window_note": "1:30 PM Los Angeles (4:30 PM EST / 2:30 AM PKT) — peak USA YouTube Shorts afternoon surge",
+    "scheduled_dueAt": "2026-12-28T13:30:00-08:00",
     "type": "short",
-    "categoryId": "1",
+    "categoryId": "15",
+    "categoryName": "Pets & Animals (verified from @meowtube24 65.2M-view hit)",
+    "privacy": "unlisted",
     "madeForKids": false,
     "isAiGenerated": true,
-    "title": "Orange Cat Catches Giant Fish & Cooks Feast! 🐱🐟🔥 EP 1",
-    "description": "Watch this funny orange cat chef catch a giant river fish and cook a sizzling campfire feast in 3D animated ASMR! 🐱🐟🔥\n\nJust when our hungry orange tabby finishes his crispy campfire dinner, a massive river splash changes everything—wait for the ending!\n\n💬 Would you eat Chef Cat's campfire fish? Comment below and subscribe to MeowToMeal for daily 3D cat cartoon stories and weekly 4K cooking movies!\n\nDisclaimer: This 3D animated cartoon story is fictional and intended for a general audience aged 13 and above, created for entertainment purposes.\n\n#OrangeCat #CatChef #3DAnimation #CatCooking #Shorts",
+    "title": "Ginger Cat Catches Giant Fish & Cooks Feast! 🐱🐟🔥 EP 1",
+    "description": "Watch this funny ginger cat chef catch a giant river fish and cook a sizzling campfire feast in 3D animated ASMR! 🐱🐟🔥\n\nJust when our hungry orange tabby finishes his crispy campfire dinner, a massive river splash changes everything—wait for the ending!\n\n💬 Would you eat Ginger Cat's campfire fish? Comment below and subscribe to MeowToMeal for daily ginger cat stories and weekly 4K 3D cooking movies!\n\nDisclaimer: This 3D animated cartoon story is fictional and intended for a general audience aged 13 and above, created for entertainment purposes.\n\n#GingerCat #Cat #CatChef #Funny #Shorts",
     "tags_for_youtube_studio": [
+      "ginger cat",
       "orange cat cooking",
       "cat chef",
+      "cat story",
       "cat catching fish in the river",
       "3d cat cartoon shorts",
       "cat cooking asmr",
       "funny cat cartoon",
       "orange cat story",
       "3d animated cartoon",
-      "3d cinematic animation",
+      "cute cat",
       "cat hunting fish",
       "campfire cat cooking",
-      "animated animal story",
-      "ginger cat cooking",
       "MeowToMeal",
       "funny animal animation"
     ],
-    "pinned_comment": "Wait till the giant splash at the end! 😂🐟 What should Chef Cat hunt & cook in EP 2 — Giant River Crab 🦀 or Cheeky Mouse Chase 🐭?"
+    "pinned_comment": "Wait till the giant splash at the end! 😂🐟 What should Ginger Cat hunt & cook in EP 2 — Giant River Crab 🦀 or Cheeky Mouse Chase 🐭?"
   },
   "facebook": {
     "channelId": "6b30c251ff36e1dda2f711db",
     "timezone": "America/Los_Angeles",
-    "recommended_dueAt": "2026-12-27T07:30:00-08:00",
-    "recommended_window_note": "7:30 AM Los Angeles (10:30 AM EST / 8:30 PM PKT) — simultaneous USA morning Reels peak + South Asia evening peak",
+    "scheduled_dueAt": "2026-12-28T07:30:00-08:00",
     "type": "reel",
-    "caption": "This hungry orange cat caught a giant river fish and turned it into the crispiest campfire feast! 🐱🐟🔥\n\nNothing beats cozy campfire cooking in the woods—until something even bigger splashes right behind him. What dish should he cook next?\n\n#OrangeCat #CatChef #3DAnimation"
+    "caption": "This hungry ginger cat caught a giant river fish and turned it into the crispiest campfire feast! 🐱🐟🔥\n\nNothing beats cozy campfire cooking in the woods—until something even bigger splashes right behind him. What should he cook in Episode 2?\n\n#GingerCat #CatChef #CuteCats"
   },
   "tiktok": {
     "channelId": "6b30bc4fff36e1dda2f6de7a",
     "timezone": "Asia/Karachi",
-    "recommended_dueAt": "2026-12-27T20:30:00+05:00",
-    "recommended_window_note": "8:30 PM Karachi (PKT) — peak Pakistan/South Asia evening engagement window",
+    "scheduled_dueAt": "2026-12-28T20:30:00+05:00",
     "isAiGenerated": true,
-    "title": "Orange Cat Catches Giant Fish & Cooks Campfire Feast! EP 1",
-    "caption": "Orange cat chef caught a giant river fish and cooked the crispiest campfire feast 🐱🐟🔥 Wait for that splash at the end! 😂 #catchef #catcooking #orangecat #catfishing #asmrcooking"
+    "title": "Ginger Cat Catches Giant Fish & Cooks Feast! EP 1",
+    "caption": "Hungry ginger cat chef caught a giant river fish and cooked the crispiest campfire feast 🐱🐟🔥 Wait for that splash at the end! 😂 #gingercat #catchef #catcooking #catstory #asmrcooking"
   }
 }
