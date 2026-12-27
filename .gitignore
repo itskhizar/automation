@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+tools/
+**/__pycache__/
+**/_work/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+.env

@@ -1,0 +1,16 @@
+{
+  "name": "research_automation",
+  "version": "1.0.0",
+  "description": "This project uses the **HasData TikTok MCP Server** (`https://mcp.hasdata.com/mcp?apis=tiktok`) connected to Antigravity to research live public TikTok trends, breakout videos, transcripts, comments, SEO keywords, and hashtags — then turn them into ready-to-film video concepts and scripts.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "hyperframes": "^0.10.76"
+  }
+}
