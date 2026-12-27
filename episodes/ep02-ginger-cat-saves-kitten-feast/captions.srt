@@ -1,0 +1,15 @@
+1
+00:00:01,500 --> 00:00:05,200
+Hey little buddy, come inside!
+
+2
+00:00:09,500 --> 00:00:12,500
+Warm soup coming up!
+
+3
+00:00:20,500 --> 00:00:23,200
+Mmm, smells amazing!
+
+4
+00:00:26,800 --> 00:00:30,800
+Best friends forever!
