@@ -1,9 +1,12 @@
 # Multi-Platform Content Schedule & Publish Log
 
-> **100% Automated Cloud Pipeline:** Buffer (`My organization`) publishes all 3 platforms on schedule (`Public`), and Zapier Cloud Workflow `01a2bb54-5767-7fc6-9802-175b16e48bb2` (`MeowToMeal YouTube Auto-SEO Tags & First Comment`, Trigger: `active`) automatically injects all **15 researched USA SEO tags**, sets **`en-US`** language, and posts the **opening engagement comment** within minutes of each YouTube Short going live — even when the PC is off.
+> **PUBLISHING MODE (Updated 2026-12-29): MANUAL NATIVE UPLOADS ONLY**
+> - Buffer auto-scheduling cleared (all remaining scheduled & failed queue posts deleted in `My organization`).
+> - Zapier Cloud Workflow `01a2bb54-5767-7fc6-9802-175b16e48bb2` (`MeowToMeal YouTube Auto-SEO Tags & First Comment`) **disabled** (`enabled: false`, trigger `released`).
+> - Going forward: Antigravity handles **Research + Video Creation + Thumbnails + Complete Copy-Paste SEO/AEO/GEO Packs**; the user uploads natively in YouTube Studio, TikTok, and Facebook!
 
-| Publish Date | Episode Slug | YouTube Shorts (`America/Los_Angeles`) | Facebook Reels (`America/Los_Angeles`) | TikTok (`Asia/Karachi`) | Automation Status |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Mon 2026-12-28** | `ep01-giant-river-fish-feast` | **`1:30 PM PT`** (`21:30Z` / `2:30 AM PKT` Tue) · `6b30f2dbd030968943786f56` · **`Public`** · Cat `15` | **`7:30 AM PT`** (`15:30Z` / `8:30 PM PKT`) · `6b30f2dbe1a66c0620b79060` · `Reel` | **`8:30 PM PKT`** (`15:30Z`) · `6b30f2dccd21efd26284c52c` | **SCHEDULED + AUTO-SEO LIVE** |
-| **Tue 2026-12-29** | `ep02-ginger-cat-saves-kitten-feast` | **`1:30 PM PT`** (`21:30Z` / `2:30 AM PKT` Wed) · `6b312fa53e18cd5004bd1cc7` · **`Public`** · Cat `15` | **`7:30 AM PT`** (`15:30Z` / `8:30 PM PKT`) · `6b312fa5099bea9d03131558` · `Reel` | **`8:30 PM PKT`** (`15:30Z`) · `6b312fa60bfafb393b8f3573` | **SCHEDULED + AUTO-SEO LIVE** |
-| **Wed 2026-12-30** | `ep03-ginger-cat-vs-mouse-kitchen` | **`1:30 PM PT`** (`21:30Z` / `2:30 AM PKT` Thu) · `6b31366abecfa98201848305` · **`Public`** · Cat `15` | **`7:30 AM PT`** (`15:30Z` / `8:30 PM PKT`) · `6b31366ebecfa98201848339` · `Reel` | **`8:30 PM PKT`** (`15:30Z`) · `6b3136717b4f623d927e4077` | **SCHEDULED + AUTO-SEO LIVE** |
+| Episode | Local 1080p Master | YouTube (`MeowToMeal`) | Facebook (`Meow to Meal`) | TikTok (`@meowtomeal`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **EP 1** `ep01-giant-river-fish-feast` | `episodes/ep01-giant-river-fish-feast/ep01_FINAL_1080p.mp4` | **Ready for Manual Upload** (Buffer failed daily limit; cleared) | Published Mon Dec 28 (`8:31 PM PKT`) | Published Mon Dec 28 (`8:32 PM PKT`) |
+| **EP 2** `ep02-ginger-cat-saves-kitten-feast` | `episodes/ep02-ginger-cat-saves-kitten-feast/ep02_FINAL_1080p.mp4` | **Ready for Manual Upload** (Buffer cancelled) | Published Tue Dec 29 (`8:30 PM PKT`) | Published Tue Dec 29 (`8:30 PM PKT`) |
+| **EP 3** `ep03-ginger-cat-vs-mouse-kitchen` | `episodes/ep03-ginger-cat-vs-mouse-kitchen/ep03_FINAL_1080p.mp4` | **Ready for Manual Upload** (Buffer cancelled) | **Ready for Manual Upload** (Buffer cancelled) | **Ready for Manual Upload** (Buffer cancelled) |

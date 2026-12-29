@@ -72,21 +72,20 @@ High-end Pixar and DreamWorks photorealistic 3D animated cinema render, physical
 
 ---
 
-## 5. Connected Accounts, Buffer Setup & Dual-Region USA/Asia Strategy
+## 5. Publishing Policy (MANUAL ONLY — NO AUTO-PUBLISHING) & Dual-Region USA/Asia Strategy
 
-* **Buffer Organization:** `My organization` (`6b2ceffc3f4a97ea2d992cba`)
-* **ALL 3 Brand Channels LIVE & Connected in Buffer (Verified Timezones):**
-  * **YouTube (PRIMARY USA HIGH-RPM ENGINE):** `MeowToMeal` (`6b30bb53ff36e1dda2f6d3fa`, Channel URL: `https://www.youtube.com/channel/UC0cc610DhcWUC085jEeInpQ`) — **Buffer Timezone: `America/Los_Angeles` (PT)** | Phone verified ✅ | Default language: **`en-US`** ✅ | Shorts Category: **`Pets & Animals` (`categoryId: "15"` — verified from `@meowtube24`'s 65.2M-view hit!)**, Long-Form Category: `Film & Animation` (`1`) or `Pets & Animals` (`15`), `madeForKids: false` (+ 13+ general audience disclaimer!)
-    * **Best Daily USA Schedule Slots (in LA Time):** **`1:30 PM PT`** (`13:30:00-08:00` = `4:30 PM EST` / `2:30 AM PKT`) daily + Fri/Sat bonus **`3:30 PM PT`** (`15:30:00-08:00` = `6:30 PM EST`).
-  * **Facebook Page (USA & GLOBAL ENGINE):** `Meow to Meal` (`6b30c251ff36e1dda2f711db`) — **Buffer Timezone: `America/Los_Angeles` (PT)** | `Video Creator`
-    * **Best Daily USA + Asia Overlap Slot (in LA Time):** **`7:30 AM PT`** (`07:30:00-08:00` = `10:30 AM EST` / `8:30 PM PKT`) daily — hits USA morning Reels peak AND South Asia evening peak at the same time!
-  * **TikTok (PAKISTAN / REGIONAL ENGINE):** `meowtomeal` (`6b30bc4fff36e1dda2f6de7a`) — **Buffer Timezone: `Asia/Karachi` (PKT)** | `Display Name: MeowToMeal | 3D Cat Chef & Fun`
-    * **Best Daily PKT Schedule Slots (in Karachi Time):** **`8:30 PM PKT`** (`20:30:00+05:00`) daily + Sat/Sun bonus **`11:00 AM PKT`** (`11:00:00+05:00`).
-* **Zapier 24/7 Cloud Auto-SEO Engine (LIVE — Zero Manual Work!):**
-  * **Connected `MeowToMeal` YouTube Connection ID:** `028c4e7b-9cd4-87d9-af6e-308080b2f057` (`UC0cc610DhcWUC085jEeInpQ`, `@meowtomeal`) — *NOTE: Always pass this connection ID when targeting `MeowToMeal` so it never touches `@desitoonsglobal` (`023d7a4e-4a49-8d3a-98c4-9a209eccc7a7`).*
-  * **Published Cloud Workflow:** `MeowToMeal YouTube Auto-SEO Tags & First Comment` (ID: `01a2bb54-5767-7fc6-9802-175b16e48bb2`, `enabled: true`, trigger `New Video in Channel` = `active`, Editor: `https://zapier.com/workflow/01a2bb54-5767-7fc6-9802-175b16e48bb2`).
-  * **What it does automatically in the cloud (even when PC is off):** Within minutes of Buffer publishing any `MeowToMeal` YouTube Short/video as `Public`, Zapier automatically injects all **15 researched USA SEO tags** (matched for EP 1, EP 2, EP 3, plus a universal MeowToMeal USA fallback for EP 4+), sets `defaultLanguage: "en-US"` & `defaultAudioLanguage: "en-US"`, and posts the opening engagement comment on the video. *(When creating EP 4+, optionally update the workflow's `EPISODE_SEO_PACKS` map or let the universal pack apply.)*
-* **Mandatory Live-Research-First Loop:** Before EVERY video, run live US YouTube Autocomplete (`scripts/youtube_autocomplete.py`) + Zapier YouTube `find_video` (`region_code: US`) + HasData TikTok + Buffer `get_aggregated_post_metrics` so every episode compounds performance day over day.
+* **MANDATORY PUBLISHING MODE (UPDATED 2026-12-29): 100% MANUAL NATIVE UPLOADS ONLY!**
+  * **DO NOT schedule or auto-publish via Buffer**, and **DO NOT auto-edit/auto-comment via Zapier**.
+  * All remaining Buffer scheduled/failed queue items were cleared (`My organization`, `6b2ceffc3f4a97ea2d992cba`) and the Zapier Auto-SEO workflow (`01a2bb54-5767-7fc6-9802-175b16e48bb2`) was **disabled** (`enabled: false`) per user request after Buffer hit YouTube's third-party daily upload limit and native manual uploads give better reach, custom Shorts thumbnails, and native sound/tag control.
+  * **Antigravity's Role on Every New Video:**
+    1. Run **Live Multi-Platform Viral Research** (US YouTube Autocomplete `scripts/youtube_autocomplete.py`, Zapier YouTube read-only search `region_code: US`, HasData TikTok MCP).
+    2. Create **7-Pillar Photorealistic 1080p/4K Videos + Thumbnails + Whisper Captions** (Google Flow, HyperFrames, FFmpeg, Canva/Flow) and save cleanly to `episodes/<slug>/`.
+    3. Deliver a **1-Click Copy-Paste SEO/AEO/GEO Publishing Pack** (YouTube Title, Description, 15 Ordered Tags, Pinned Comment, Category `15` `Pets & Animals`, `en-US`, `Not Made for Kids`; TikTok Caption + 5 Hashtags; Facebook Reels Caption + 1–3 Hashtags; plus best manual upload time) so the user publishes natively in YouTube Studio, TikTok, and Facebook!
+* **Channel Reference & Best Manual Upload Windows:**
+  * **YouTube (PRIMARY USA HIGH-RPM ENGINE):** `MeowToMeal` (`UC0cc610DhcWUC085jEeInpQ`, `@meowtomeal`) — Phone verified ✅ | Default language: **`en-US`** ✅ | Shorts Category: **`Pets & Animals` (`15`)**, `Not Made for Kids` (+ 13+ disclaimer) | **Best Manual Upload Window:** **`1:30 PM PT` (`2:30 AM PKT` or schedule natively inside YouTube Studio for `1:30 PM PT` / `4:30 PM EST`)** + Fri/Sat bonus `3:30 PM PT`.
+  * **Facebook Page (USA & GLOBAL ENGINE):** `Meow to Meal` (`Video Creator`) — **Best Manual Upload Window:** **`8:30 PM PKT`** (`7:30 AM PT` / `10:30 AM EST` USA morning + South Asia evening overlap!).
+  * **TikTok (PAKISTAN / REGIONAL ENGINE):** `@meowtomeal` — **Best Manual Upload Window:** **`8:30 PM PKT`** daily + Sat/Sun `11:00 AM PKT`.
+* **Zapier YouTube Read-Only Reference:** Connection ID `028c4e7b-9cd4-87d9-af6e-308080b2f057` (`MeowToMeal`) — use for **read-only research/analytics only** (never auto-publish; Cloud Workflow `01a2bb54-5767-7fc6-9802-175b16e48bb2` is kept **disabled**).
 * **Target Market Priority (via `.agents/skills/audience-geo-targeting/SKILL.md`):**
   * **Primary:** **USA / UK / Canada / Australia / Global English (`target: usa`)** for maximum Tier-1 AdSense RPM (especially 8–12 min 16:9 Long-Form YouTube movies modeled on `Mama Toons`'s 32.55M-view `en-US` formula + `CoComelon` pacing!).
   * **Secondary:** **South Asia & Global Asia (`target: both`)** via universal visual storytelling + crisp ASMR foley.
