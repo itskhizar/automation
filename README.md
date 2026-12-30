@@ -29,6 +29,13 @@ c:\research_automation\
     │   ├── research/                      ← CarTok viral benchmarks & hashtags
     │   ├── vehicles/corolla-b1226/        ← Raw photos, hero plate, 3 ready-to-upload 1080p masters
     │   └── publish-log.md                 ← Car edits upload tracker
+    ├── faceless-studio/                   ← USA High-RPM Faceless Channels & Style Cloning Studio
+    │   ├── MEMORY.md                      ← 6 free local tools, REAS & 12-Step Cloner rules
+    │   ├── prompts/                       ← Distilled REAS + 12-Step Channel Cloner prompt vault
+    │   ├── research/                      ← 4-video teardown & Top 6 USA High-RPM niche rankings
+    │   ├── styles/                        ← Reusable reverse-engineered Style Bibles
+    │   ├── channels/                      ← Dedicated folders for your chosen faceless channel(s)
+    │   └── publish-log.md                 ← Manual upload & CTR/RPM tracker
     └── archive/                           ← Legacy research (kept safe, out of the way)
 ```
 
