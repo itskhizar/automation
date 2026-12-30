@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khizar Ahmad — Software Engineer | Full-Stack Developer | IT Systems &amp; Operations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --navy: #173454;
+      --navy-mid: #234B76;
+      --link: #1A5296;
+      --ink: #161C26;
+      --body: #2C3544;
+      --muted: #586578;
+      --rule: #D3DCE7;
+      --timeline: #BFCDE0;
+      --soft-bg: #F5F7FA;
+    }
+
+    html, body {
+      width: 210mm;
+      background: #ffffff;
+      color: var(--ink);
+      font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 9.15pt;
+      line-height: 1.44;
+      -webkit-font-smoothing: antialiased;
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+      border-bottom: 0.75px solid rgba(26, 82, 150, 0.35);
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 12mm 14mm 11mm 14mm;
+      position: relative;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    /* ─── HEADER (Europass-inspired top-left circular headshot) ─── */
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding-bottom: 11px;
+      border-bottom: 1.6px solid var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .photo-wrap {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+      border: 2px solid var(--navy);
+      padding: 2px;
+      background: #ffffff;
+    }
+
+    .photo-wrap img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 16%;
+      display: block;
+    }
+
+    .header-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .name-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    h1 {
+      font-size: 20pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+
+    .availability-tag {
+      font-size: 7.7pt;
+      font-weight: 600;
+      color: var(--navy-mid);
+      background: var(--soft-bg);
+      border: 0.8px solid var(--rule);
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+
+    .headline {
+      font-size: 10pt;
+      font-weight: 600;
+      color: var(--body);
+      margin-top: 3px;
+      margin-bottom: 6px;
+      letter-spacing: 0.01em;
+    }
+
+    .meta-line {
+      font-size: 8.05pt;
+      color: var(--body);
+      line-height: 1.55;
+      white-space: nowrap;
+    }
+
+    .meta-line .label {
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .sep {
+      color: #9AA7B8;
+      margin: 0 5px;
+    }
+
+    /* ─── SECTION HEADINGS ─── */
+    .section {
+      margin-bottom: 10.5px;
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      font-size: 9.35pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--navy);
+      padding-bottom: 4px;
+      background: linear-gradient(to right, var(--navy) 36px, var(--rule) 36px) left bottom / 100% 1.5px no-repeat;
+      margin-bottom: 7.5px;
+    }
+
+    /* ─── ABOUT ME ─── */
+    .about-text {
+      color: var(--body);
+      font-size: 9.1pt;
+      line-height: 1.48;
+      text-align: left;
+    }
+
+    /* ─── EUROPASS TIMELINE ENTRIES (NO BULLETS) ─── */
+    .entry {
+      border-left: 1.7px solid var(--timeline);
+      padding-left: 11px;
+      margin-bottom: 10px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 1.5px;
+    }
+
+    .entry-role {
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .entry-org {
+      font-weight: 600;
+      color: var(--navy-mid);
+    }
+
+    .entry-date {
+      font-size: 8.15pt;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .entry-submeta {
+      font-size: 8.2pt;
+      color: var(--muted);
+      margin-bottom: 3.5px;
+    }
+
+    .entry-desc {
+      font-size: 8.95pt;
+      color: var(--body);
+      line-height: 1.45;
+    }
+
+    .edu-compact {
+      border-left: 1.7px solid var(--timeline);
+      padding-left: 11px;
+      margin-top: 7px;
+      font-size: 8.7pt;
+      color: var(--body);
+      line-height: 1.48;
+    }
+
+    .edu-compact strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* ─── PAGE 2 RUNNING HEADER (SUBTLE) ─── */
+    .page2-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 7.9pt;
+      color: var(--muted);
+      border-bottom: 0.75px solid var(--rule);
+      padding-bottom: 4px;
+      margin-bottom: 11px;
+    }
+
+    .page2-top strong {
+      color: var(--navy);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    /* ─── PROJECTS (COMPACT, NO BULLETS) ─── */
+    .project {
+      border-left: 1.7px solid var(--timeline);
+      padding-left: 10px;
+      margin-bottom: 6.5px;
+    }
+
+    .project:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .project-title {
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .project-tag {
+      font-weight: 500;
+      color: var(--muted);
+      font-size: 8.1pt;
+    }
+
+    .project-link {
+      font-size: 8pt;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .project-stack {
+      font-size: 7.85pt;
+      font-weight: 600;
+      color: var(--navy-mid);
+      margin-top: 0.5px;
+      margin-bottom: 1.5px;
+    }
+
+    .project-desc {
+      font-size: 8.5pt;
+      color: var(--body);
+      line-height: 1.37;
+    }
+
+    /* ─── SKILLS (EUROPASS INLINE PIPE-SEPARATED, NO BULLETS) ─── */
+    .skill-row {
+      margin-bottom: 4px;
+      font-size: 8.4pt;
+      line-height: 1.4;
+      color: var(--body);
+    }
+
+    .skill-row:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .skill-cat {
+      font-weight: 700;
+      color: var(--navy);
+      margin-right: 4px;
+    }
+
+    .pipe {
+      color: #9AA7B8;
+      margin: 0 3.5px;
+      font-weight: 400;
+    }
+
+    .scope-note {
+      font-size: 7.65pt;
+      font-style: italic;
+      color: var(--muted);
+      margin-top: 2px;
+      margin-bottom: 5px;
+      padding-left: 8px;
+      border-left: 1.5px solid var(--rule);
+    }
+
+    /* ─── ACHIEVEMENTS (NO BULLETS) ─── */
+    .award-entry {
+      border-left: 1.7px solid var(--timeline);
+      padding-left: 10px;
+      margin-bottom: 6px;
+    }
+
+    .award-entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .award-title {
+      font-size: 8.85pt;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .award-desc {
+      font-size: 8.55pt;
+      color: var(--body);
+      line-height: 1.38;
+    }
+
+    /* ─── EUROPASS LANGUAGE TABLE (NO BULLETS) ─── */
+    .lang-mother {
+      font-size: 8.6pt;
+      color: var(--body);
+      margin-bottom: 5px;
+    }
+
+    .lang-mother strong {
+      color: var(--navy);
+    }
+
+    .lang-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 8.15pt;
+      border: 0.8px solid var(--rule);
+    }
+
+    .lang-table th {
+      background: var(--soft-bg);
+      color: var(--navy);
+      font-weight: 700;
+      text-align: center;
+      padding: 4px 6px;
+      border: 0.8px solid var(--rule);
+      font-size: 7.75pt;
+      letter-spacing: 0.03em;
+    }
+
+    .lang-table th:first-child {
+      text-align: left;
+      padding-left: 8px;
+    }
+
+    .lang-table td {
+      text-align: center;
+      padding: 4.5px 6px;
+      border: 0.8px solid var(--rule);
+      color: var(--body);
+    }
+
+    .lang-table td:first-child {
+      text-align: left;
+      padding-left: 8px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .lang-note {
+      font-size: 7.45pt;
+      color: var(--muted);
+      margin-top: 3.5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ════════════════════ PAGE 1 ════════════════════ -->
+  <div class="page">
+
+    <!-- HEADER + CIRCULAR PHOTO -->
+    <header class="header">
+      <div class="photo-wrap">
+        <img src="Khizar_Ahmad_Headshot_web.jpg" alt="Khizar Ahmad" />
+      </div>
+      <div class="header-info">
+        <div class="name-row">
+          <h1>KHIZAR AHMAD</h1>
+          <span class="availability-tag">Open to Relocation &amp; Remote</span>
+        </div>
+        <div class="headline">Software Engineer &nbsp;|&nbsp; Full-Stack Developer &nbsp;|&nbsp; IT Systems &amp; Operations</div>
+        <div class="meta-line">
+          <a href="mailto:devworkspace3300@gmail.com">devworkspace3300@gmail.com</a>
+          <span class="sep">|</span>
+          <a href="tel:+923328912706">+92 332 8912706</a>
+          <span class="sep">|</span>
+          Mansehra, Pakistan
+          <span class="sep">|</span>
+          <span class="label">Nationality:</span> Pakistani
+        </div>
+        <div class="meta-line">
+          <span class="label">Portfolio:</span> <a href="https://www.khizarahmad.com/">khizarahmad.com</a>
+          <span class="sep">|</span>
+          <span class="label">LinkedIn:</span> <a href="https://www.linkedin.com/in/khizar-ahmad-0b2935248/">linkedin.com/in/khizar-ahmad</a>
+          <span class="sep">|</span>
+          <span class="label">GitHub:</span> <a href="https://github.com/itskhizar">github.com/itskhizar</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ABOUT ME -->
+    <section class="section">
+      <h2 class="section-title">About Me</h2>
+      <p class="about-text">
+        I am a Computer Science graduate from Hazara University and a Full-Stack Software Engineer with four years of production work at Filenod, where I have built web platforms, coordinated client delivery in Pakistan and the UK, and managed daily academy and operational systems. Right now, I build and maintain full-stack applications with React, TypeScript, NestJS, PHP, PostgreSQL, and MySQL while integrating practical AI-assisted workflows and MCP tooling. My current focus is joining an engineering, IT systems, telecom, or technical administration team where dependable software delivery, structured Excel reporting, and clear client communication create immediate value.
+      </p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-role">Bachelor of Science in Computer Science (BSCS) <span class="entry-org">— Hazara University</span></div>
+          <div class="entry-date">2022 – 2026 &nbsp;|&nbsp; Mansehra, Pakistan</div>
+        </div>
+        <div class="entry-submeta">
+          CGPA: 3.02 / 4.00 &nbsp;|&nbsp; Department of Computer Science &amp; IT, Dhodial, Mansehra &nbsp;|&nbsp; Website: <a href="https://www.hu.edu.pk/">www.hu.edu.pk</a>
+        </div>
+        <p class="entry-desc">
+          Completed core studies in data structures, relational database management, operating systems, computer networks, and software engineering. Built my Final Year Project, <strong>Roomzy</strong> (<a href="https://roomzy.com.pk/">roomzy.com.pk</a>), a smart student accommodation platform connecting students and property owners with search, filtering, and multi-role rental management.
+        </p>
+      </div>
+
+      <div class="edu-compact">
+        <div><strong>Intermediate (F.Sc. Computer Science)</strong> — Iqra Academy, Abbottabad, Pakistan</div>
+        <div><strong>Matriculation (Computer Science)</strong> — Iqra Academy, Abbottabad, Pakistan</div>
+      </div>
+    </section>
+
+    <!-- LANGUAGES (EUROPASS STYLE TABLE — RIGHT AFTER EDUCATION LIKE REFERENCE CV) -->
+    <section class="section">
+      <h2 class="section-title">Language Skills</h2>
+      <div class="lang-mother"><strong>Mother Tongue:</strong> Urdu (Native)</div>
+      <table class="lang-table">
+        <thead>
+          <tr>
+            <th>Other Language</th>
+            <th>Listening</th>
+            <th>Reading</th>
+            <th>Spoken Interaction</th>
+            <th>Spoken Production</th>
+            <th>Writing</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>English (Professional Working Proficiency)</td>
+            <td>C1</td>
+            <td>C1</td>
+            <td>C1</td>
+            <td>C1</td>
+            <td>C1</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="lang-note">CEFR scale: A1/A2 Basic &nbsp;|&nbsp; B1/B2 Independent &nbsp;|&nbsp; C1/C2 Proficient. Used daily for UK client and technical stakeholder communication.</div>
+    </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section class="section">
+      <h2 class="section-title">Work Experience</h2>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-role">Full-Stack Developer &amp; Technical Team Lead <span class="entry-org">— Filenod</span></div>
+          <div class="entry-date">2021 – 2026 &nbsp;|&nbsp; Pakistan</div>
+        </div>
+        <p class="entry-desc">
+          Led technical delivery across internal software products and client contracts in Pakistan and the UK, guiding projects from requirement analysis and schema design through coding, testing, deployment, and production troubleshooting. Built REST APIs, connected React and PHP frontends with MySQL and PostgreSQL databases, and served as the primary technical contact for company leadership and external clients. Coordinated team priorities, delivery timelines, technical documentation, and Excel/Google Sheets progress trackers to keep concurrent releases on schedule.
+        </p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-role">Academy Platform Lead &amp; Full-Stack Developer <span class="entry-org">— Filenod Academy</span></div>
+          <div class="entry-date">2023 – 2025 &nbsp;|&nbsp; Pakistan</div>
+        </div>
+        <p class="entry-desc">
+          Designed, built, and ran Filenod Academy's SaaS learning management platform using PHP, MySQL, Tailwind CSS, and JavaScript, bridging technical systems with day-to-day academic administration. Oversaw course setup, student onboarding, attendance and grading workflows, role-based data access, and general administrative record-keeping across staff and learners. Maintained platform configuration, resolved live technical issues, and prepared structured enrollment, attendance, and operational reports in Microsoft Excel and Word.
+        </p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-role">Full-Stack Engineer &amp; Team Lead <span class="entry-org">— TA Recruit (UK)</span></div>
+          <div class="entry-date">2024 – 2025 &nbsp;|&nbsp; Remote (UK)</div>
+        </div>
+        <p class="entry-desc">
+          Directed a full-stack team building and maintaining a production recruitment management system for a UK staffing client using PHP, MySQL, Bootstrap, AJAX, and jQuery. Delivered candidate registration, profile management, compliance documentation tracking, and administrative hiring dashboards linked directly to backend data. Acted as the primary technical liaison with UK stakeholders, translating HR and hiring requirements into working workflows while reporting milestones, technical choices, and project status clearly.
+        </p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ════════════════════ PAGE 2 ════════════════════ -->
+  <div class="page">
+
+    <div class="page2-top">
+      <strong>KHIZAR AHMAD — CURRICULUM VITAE</strong>
+      <span><a href="https://www.khizarahmad.com/">khizarahmad.com</a> &nbsp;|&nbsp; devworkspace3300@gmail.com &nbsp;|&nbsp; +92 332 8912706</span>
+    </div>
+
+    <!-- SELECTED PROJECTS -->
+    <section class="section">
+      <h2 class="section-title">Selected Projects</h2>
+
+      <div class="project">
+        <div class="project-head">
+          <div class="project-title">Roomzy — Smart Student Accommodation Platform <span class="project-tag">(Final Year Project)</span></div>
+          <a class="project-link" href="https://roomzy.com.pk/">roomzy.com.pk</a>
+        </div>
+        <div class="project-stack">React.js &nbsp;|&nbsp; TypeScript &nbsp;|&nbsp; Tailwind CSS &nbsp;|&nbsp; Node.js &nbsp;|&nbsp; NestJS &nbsp;|&nbsp; PostgreSQL &nbsp;|&nbsp; TypeORM</div>
+        <p class="project-desc">Built a full-stack property discovery and rental management platform with dedicated student, owner, and admin workflows, modular NestJS REST APIs, authentication, search filtering, and a relational PostgreSQL schema.</p>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <div class="project-title">TA Recruit — Recruitment Management System <span class="project-tag">(UK Client)</span></div>
+          <a class="project-link" href="https://tarecruit.co.uk/">tarecruit.co.uk</a>
+        </div>
+        <div class="project-stack">PHP &nbsp;|&nbsp; MySQL &nbsp;|&nbsp; Bootstrap &nbsp;|&nbsp; AJAX &nbsp;|&nbsp; jQuery</div>
+        <p class="project-desc">Delivered a production staffing platform automating candidate onboarding, profile records, compliance document uploads, status tracking, and hiring analytics dashboards for UK recruiters.</p>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <div class="project-title">Filenod Academy — Learning Management SaaS Platform</div>
+          <a class="project-link" href="https://academy.filenod.com/">academy.filenod.com</a>
+        </div>
+        <div class="project-stack">PHP &nbsp;|&nbsp; MySQL &nbsp;|&nbsp; Tailwind CSS &nbsp;|&nbsp; JavaScript</div>
+        <p class="project-desc">Engineered a SaaS education platform handling dynamic course delivery, student enrollment, attendance and grading workflows, and responsive administrative dashboards for staff and learners.</p>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <div class="project-title">Al Rasheed Hospital &amp; Kidney Center — Web &amp; Management Solution</div>
+          <a class="project-link" href="https://arh.com.pk/">arh.com.pk</a>
+        </div>
+        <div class="project-stack">PHP &nbsp;|&nbsp; MySQL &nbsp;|&nbsp; Tailwind CSS</div>
+        <p class="project-desc">Developed the hospital website and database-backed management tools supporting online appointment scheduling, doctor directories, patient workflows, and ongoing server configuration and maintenance.</p>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <div class="project-title">Fine Art Minerals — Expense &amp; Analytics System</div>
+          <a class="project-link" href="https://famaccounts.com/">famaccounts.com</a>
+        </div>
+        <div class="project-stack">PHP &nbsp;|&nbsp; MySQL &nbsp;|&nbsp; Bootstrap</div>
+        <p class="project-desc">Built a financial operations web application for daily expense tracking, structured accounting records, and analytical reporting through a responsive administrative panel.</p>
+      </div>
+
+      <div class="project">
+        <div class="project-head">
+          <div class="project-title">The Tax Consultant — UK Client Business Portal</div>
+          <a class="project-link" href="https://thetaxconsultant.co.uk/">thetaxconsultant.co.uk</a>
+        </div>
+        <div class="project-stack">PHP &nbsp;|&nbsp; MySQL &nbsp;|&nbsp; Bootstrap</div>
+        <p class="project-desc">Created a secure client management portal for a UK tax consultancy, streamlining backend client data handling, record organization, and responsive administrative workflows.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS & TECHNICAL FOUNDATION (NO BULLETS — EUROPASS INLINE FORMAT) -->
+    <section class="section">
+      <h2 class="section-title">Skills &amp; Technical Foundation</h2>
+
+      <div class="skill-row">
+        <span class="skill-cat">Programming &amp; Web Stack:</span>
+        JavaScript (ES6+)<span class="pipe">|</span>TypeScript<span class="pipe">|</span>PHP<span class="pipe">|</span>HTML5<span class="pipe">|</span>CSS3<span class="pipe">|</span>React.js<span class="pipe">|</span>Tailwind CSS<span class="pipe">|</span>Bootstrap<span class="pipe">|</span>AJAX<span class="pipe">|</span>jQuery<span class="pipe">|</span>Node.js<span class="pipe">|</span>Express.js<span class="pipe">|</span>NestJS<span class="pipe">|</span>TypeORM
+      </div>
+
+      <div class="skill-row">
+        <span class="skill-cat">Databases, APIs &amp; Deployment:</span>
+        PostgreSQL<span class="pipe">|</span>MySQL<span class="pipe">|</span>MongoDB<span class="pipe">|</span>Database &amp; Schema Design<span class="pipe">|</span>REST APIs &amp; JSON<span class="pipe">|</span>Authentication &amp; Authorization<span class="pipe">|</span>Third-Party Service Integration<span class="pipe">|</span>Git &amp; GitHub<span class="pipe">|</span>Postman<span class="pipe">|</span>DrawSQL<span class="pipe">|</span>VS Code<span class="pipe">|</span>Environment Configuration &amp; Deployment
+      </div>
+
+      <div class="skill-row">
+        <span class="skill-cat">AI &amp; Workflow Automation:</span>
+        AI-Assisted Engineering<span class="pipe">|</span>AI Agents &amp; Agentic Workflows<span class="pipe">|</span>MCP (Model Context Protocol)<span class="pipe">|</span>Workflow Automation &amp; AI Tool Integration
+      </div>
+
+      <div class="skill-row">
+        <span class="skill-cat">IT &amp; Networking (Working Knowledge):</span>
+        OSI &amp; TCP/IP Models<span class="pipe">|</span>IPv4/IPv6 &amp; Subnetting<span class="pipe">|</span>DNS, DHCP &amp; NAT<span class="pipe">|</span>Routing, Switching &amp; Wireless Basics<span class="pipe">|</span>HTTP/HTTPS &amp; Client-Server Architecture<span class="pipe">|</span>Domain, Hosting &amp; CDN Concepts<span class="pipe">|</span>Linux/Ubuntu &amp; Windows<span class="pipe">|</span>SSH, Server Setup, Virtualization &amp; Docker Basics<span class="pipe">|</span>HTTPS/TLS, Firewall, VPN &amp; Access Control
+      </div>
+      <div class="scope-note">
+        Networking and infrastructure items represent technical knowledge studied and applied during web deployment, not presented as dedicated network-administration employment.
+      </div>
+
+      <div class="skill-row">
+        <span class="skill-cat">Office, Reporting &amp; Administration:</span>
+        Microsoft Excel (Formulas, Reporting, Attendance &amp; Expense Tracking)<span class="pipe">|</span>Microsoft Word (Documentation, Proposals &amp; SOPs)<span class="pipe">|</span>Microsoft PowerPoint (Client &amp; Executive Decks)<span class="pipe">|</span>Google Workspace (Docs, Sheets)<span class="pipe">|</span>Candidate/Student Onboarding<span class="pipe">|</span>Compliance &amp; Record-Keeping
+      </div>
+
+      <div class="skill-row">
+        <span class="skill-cat">Core &amp; Soft Skills:</span>
+        Client &amp; Stakeholder Communication<span class="pipe">|</span>Technical Team Leadership &amp; Coordination<span class="pipe">|</span>Requirement Analysis &amp; Solution Design<span class="pipe">|</span>SDLC Management<span class="pipe">|</span>IT Troubleshooting &amp; Technical Support<span class="pipe">|</span>Technical Documentation<span class="pipe">|</span>Organization, Time Management &amp; Multitasking
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section">
+      <h2 class="section-title">Achievements</h2>
+
+      <div class="award-entry">
+        <div class="award-title">Filenod (Pvt) Ltd — Internship Evaluation: 91% (91 / 100)</div>
+        <p class="award-desc">Earned top scores in formal technical assessment, including 29/30 in Viva Voce and 18/20 in Supervisor Evaluation for software engineering performance and delivery.</p>
+      </div>
+
+      <div class="award-entry">
+        <div class="award-title">6+ Production Web &amp; SaaS Applications Shipped (Pakistan &amp; UK)</div>
+        <p class="award-desc">Independently built and deployed six live platforms across recruitment, education, healthcare, finance, property, and tax consultancy using React, NestJS, PHP, PostgreSQL, and MySQL under a disciplined SDLC.</p>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>

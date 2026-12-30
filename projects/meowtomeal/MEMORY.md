@@ -11,9 +11,9 @@
 ## 1. Canonical Hero Character Identity Lock ("Boss Ginger" / MeowToMeal Cat)
 
 * **Google Flow Project Reference:** `https://flow.google.com/project/466faacd-ad1e-4fcd-964b-96c16a3eb81c`
-* **Original Source Image:** `c:\research_automation\assets\meowtomeal\source-reference.png`
-* **Master Turnaround & Expressions Sheet (`$` Chain):** `c:\research_automation\assets\meowtomeal\sheets\01-turnaround-expressions-sheet.png`
-* **All-Content Activities & Action Pose Sheet (`$` Chain):** `c:\research_automation\assets\meowtomeal\sheets\02-activities-action-sheet.png`
+* **Original Source Image:** `c:\research_automation\projects\meowtomeal\assets\source-reference.png`
+* **Master Turnaround & Expressions Sheet (`$` Chain):** `c:\research_automation\projects\meowtomeal\assets\sheets\01-turnaround-expressions-sheet.png`
+* **All-Content Activities & Action Pose Sheet (`$` Chain):** `c:\research_automation\projects\meowtomeal\assets\sheets\02-activities-action-sheet.png`
 
 ### Non-Negotiable Visual DNA (NEVER Drift From These Traits)
 1. **Body & Silhouette:** Plump, chubby bipedal 3D animated orange ginger tabby cat, wide fluffy cheeks, big soft cream-beige belly, sturdy chubby arms, 4 fingers per paw, thick striped orange tail, short rounded ears with peach-pink inner ears and fine white ear tufts.
@@ -59,16 +59,16 @@ High-end Pixar and DreamWorks photorealistic 3D animated cinema render, physical
 
 ---
 
-## 4. Brand Visual Assets (Saved in `assets/meowtomeal/` & Synced to `brand/meowtomeal/`)
+## 4. Brand Visual Assets (Single Source of Truth: `projects/meowtomeal/assets/`)
 
 | Asset | Master Path | Platform-Exact Export |
 | :--- | :--- | :--- |
-| **Source Reference** | `assets/meowtomeal/source-reference.png` | — |
-| **Turnaround & Expressions Sheet (`$` Chain)** | `assets/meowtomeal/sheets/01-turnaround-expressions-sheet.png` | Flow ingredient reference |
-| **All-Content Activity Sheet (`$` Chain)** | `assets/meowtomeal/sheets/02-activities-action-sheet.png` | Flow ingredient reference |
-| **Universal Profile Avatar (1:1, `$` Chain)** | `assets/meowtomeal/branding/avatar-universal-1x1.png` | `assets/meowtomeal/exports/avatar-1080x1080.png` (YT, TT, FB) |
-| **YouTube Channel Banner (16:9, `$` Chain)** | `assets/meowtomeal/branding/youtube-banner-16x9.png` | `assets/meowtomeal/exports/youtube-banner-2560x1440.png` |
-| **Facebook Page Cover Banner (`$` Chain)** | `assets/meowtomeal/branding/facebook-cover-banner.png` | `assets/meowtomeal/exports/facebook-cover-1640x624.png` |
+| **Source Reference** | `projects/meowtomeal/assets/source-reference.png` | — |
+| **Turnaround & Expressions Sheet (`$` Chain)** | `projects/meowtomeal/assets/sheets/01-turnaround-expressions-sheet.png` | Flow ingredient reference |
+| **All-Content Activity Sheet (`$` Chain)** | `projects/meowtomeal/assets/sheets/02-activities-action-sheet.png` | Flow ingredient reference |
+| **Universal Profile Avatar (1:1, `$` Chain)** | `projects/meowtomeal/assets/branding/avatar-universal-1x1.png` | `projects/meowtomeal/assets/exports/avatar-1080x1080.png` (YT, TT, FB) |
+| **YouTube Channel Banner (16:9, `$` Chain)** | `projects/meowtomeal/assets/branding/youtube-banner-16x9.png` | `projects/meowtomeal/assets/exports/youtube-banner-2560x1440.png` |
+| **Facebook Page Cover Banner (`$` Chain)** | `projects/meowtomeal/assets/branding/facebook-cover-banner.png` | `projects/meowtomeal/assets/exports/facebook-cover-1640x624.png` |
 
 ---
 

@@ -8,4 +8,7 @@ tools/
 *.webm
 *.wav
 *.mp3
+*.m4a
+**/qa_frames/
+**/qa_preview/
 .env
