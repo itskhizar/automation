@@ -1,0 +1,90 @@
+{
+  "episode_id": "ricks-clips-ep01-why-ships-are-red",
+  "style": "Style #1 — @RicksClips3000 3D Stickman Worlds (Google Flow Nano Banana 3 + Veo 3.1 Fast + edge-tts + Procedural Foley SFX + FFmpeg ASS Captions)",
+  "reference_benchmark": "https://www.youtube.com/shorts/7xS87iActkU",
+  "target_market": "usa",
+  "publishing_mode": "manual_native_upload_only",
+  "video_specs": {
+    "file": "Why_Every_Ship_Bottom_Is_Painted_Red_1080p.mp4",
+    "thumbnail": "thumbnail_9x16.jpg",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "fps": 30,
+    "duration_seconds": 30.6,
+    "loudness_lufs": -14.0,
+    "voice": "en-US-AndrewNeural (+22% rate)"
+  },
+  "keyword_strategy": {
+    "primary_keyword": "why are ships painted red below the waterline",
+    "secondary_keywords": [
+      "why are ship hulls red",
+      "why are ship bottoms red",
+      "why do ships have red bottoms",
+      "why are ship bottoms always painted red"
+    ],
+    "autocomplete_verified_us": true,
+    "spoken_in_first_3_seconds": true
+  },
+  "youtube_shorts": {
+    "title": "Why Every Ship Bottom Is Painted Red 🚢",
+    "title_char_count": 39,
+    "description": "Ever wondered why ship bottoms are always painted red below the waterline? It's not for style — red copper-oxide paint creates a toxic underwater shield that stops barnacles and algae from dragging cargo ships down, while also marking the safe load line!\n\nSubscribe for daily 3D engineering secrets & bizarre real-world history!\n\n#ships #engineering #maritime #3danimation #shorts",
+    "tags": [
+      "why are ships painted red below the waterline",
+      "why are ship bottoms red",
+      "why are ship hulls red",
+      "why do ships have red bottoms",
+      "why are ship bottoms always painted red",
+      "ship hull red paint explained",
+      "copper oxide ship paint",
+      "barnacles on ship hull",
+      "cargo ship facts",
+      "maritime engineering explained",
+      "plimsoll line explained",
+      "how things work 3d",
+      "science facts shorts",
+      "engineering secrets",
+      "3d stickman animation"
+    ],
+    "tags_csv_for_studio": "why are ships painted red below the waterline, why are ship bottoms red, why are ship hulls red, why do ships have red bottoms, why are ship bottoms always painted red, ship hull red paint explained, copper oxide ship paint, barnacles on ship hull, cargo ship facts, maritime engineering explained, plimsoll line explained, how things work 3d, science facts shorts, engineering secrets, 3d stickman animation",
+    "tags_total_chars": 445,
+    "category_id": "27",
+    "category_name": "Education",
+    "language": "English (United States)",
+    "made_for_kids": false,
+    "pinned_comment": "Wait — did you actually know that red paint is made with toxic copper to fight barnacles?! 🚢🤯 What weird everyday design secret should we animate next?",
+    "best_usa_upload_window": {
+      "usa_est": "4:30 PM – 6:30 PM EST (Fri–Sat strongest)",
+      "usa_pt": "1:30 PM – 3:30 PM PT",
+      "pkt_equivalent": "2:30 AM – 4:30 AM PKT"
+    }
+  },
+  "tiktok": {
+    "caption": "Why every ship bottom is painted bright red 🚢🤯 Wait until you see what happens underwater to a spotless white hull! #ships #engineering #sciencefacts #3danimation #howthingswork",
+    "hashtags": [
+      "#ships",
+      "#engineering",
+      "#sciencefacts",
+      "#3danimation",
+      "#howthingswork"
+    ],
+    "best_usa_upload_window": "6:00 PM – 11:00 PM EST (US account) | 6:00 PM – 11:00 PM PKT (PK account)"
+  },
+  "facebook_reels": {
+    "caption": "Why every cargo ship bottom is painted bright red below the waterline — explained in 30 seconds.\n\nThat red paint is packed with copper oxide to block barnacles and save millions in fuel, and doubles as an instant overload warning line.\n\nDid you know why ship hulls were red before watching this?\n\n#MaritimeFacts #EngineeringExplained #HowThingsWork",
+    "hashtags": [
+      "#MaritimeFacts",
+      "#EngineeringExplained",
+      "#HowThingsWork"
+    ],
+    "best_usa_upload_window": "8:00 AM – 12:00 PM EST (6:00 PM – 10:00 PM PKT — hits USA morning + South Asia evening simultaneously!)"
+  },
+  "aeo_geo_summary": {
+    "direct_answer": "Ships are painted red below the waterline because historic and modern anti-fouling hull coatings use red cuprous oxide (copper oxide) biocide, which slowly releases copper ions underwater to repel barnacles, algae, and shipworms that cause massive hydrodynamic drag. The sharp red-to-white waterline boundary also lets captains visually check cargo load depth at a glance.",
+    "key_facts": [
+      "Biofouling (barnacles and algae) on an unprotected hull can increase drag and fuel burn by up to 40%.",
+      "Red copper-oxide paint became the global maritime standard and persists today as both tradition and an instant visual waterline gauge.",
+      "When loaded with heavy cargo, the red waterline sinks toward sea level, acting alongside the Plimsoll mark to prevent dangerous overloading."
+    ]
+  }
+}

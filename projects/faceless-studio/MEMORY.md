@@ -48,6 +48,22 @@
 ## 4. Selected Channel(s) & Active Style Bibles
 
 - **Active Faceless Channel:** *(Pending user niche selection from `research/usa-high-rpm-faceless-niches-2026-12-30.md` — once chosen, create `channels/<channel-slug>/`!)*
+- **Verified Style Bible #1 — Zack D. Films 3D Micro-Explainer (`styles/zack-d-films/`):**
+  - Style Bible: `styles/zack-d-films/STYLE_BIBLE.md` (reverse-engineered frame-by-frame from `l6wc3_g3phc`)
+  - Reusable SwiftShader WebGL Renderer: `scripts/render_3d_scene.mjs` (works on Intel HD 3000 / any CPU via ANGLE SwiftShader + direct CDP JPEG streaming to FFmpeg H.264 `1080×1920` `-map_metadata -1`, supports `--preview` for visual QA rounds and `--render` with `--scale 0.6667` HD→1080p Lanczos)
+  - Critical Three.js r188 Lessons Locked In:
+    - Bundle `three.module.js` + `three.core.js` + `RoomEnvironment.js` + `RoundedBoxGeometry.js` locally in `hf/assets/vendor/` (zero CDN dependency).
+    - Never stack multiple `MeshPhysicalMaterial` panes with `transmission > 0` — use `transparent: true, clearcoat: 1.0, roughness: 0.04, depthWrite: false` so cracks/reticles/skies stay razor-sharp.
+    - Use real 2K NASA Blue Marble satellite textures (`earth_atmos_2048.jpg` + `earth_clouds_1024.png`) inside a polar-tilted `earthTiltGroup` (`rotation.x = -1.12`) with `FrontSide` Fresnel rim shader so mid-latitude oceans/continents crown the horizon with zero polar ice glare.
+  - Completed Proof-of-Concept Demo: `styles/zack-d-films/demo-airplane-window-hole/` (Three.js r188 pure-code 7-shot project + resumable `render_3d_scene.mjs` chunks)
+- **Verified Style Bible #2 — `@RicksClips3000` 3D Stickman Worlds (`styles/ricks-clips/` — FAST GOOGLE FLOW PIPELINE!):**
+  - Style Bible: `styles/ricks-clips/STYLE_BIBLE.md` (reverse-engineered frame-by-frame from `7xS87iActkU` *"Why Perfect Railroads Don't Work"*)
+  - **Ultra-Fast Production Pipeline (~10–15 min total per 30s Short vs 2+ hours pure-CPU WebGL!):**
+    1. Generate ONE locked 9:16 **Master Character & Style Plate** (`flow-text-to-image`, `nano-banana-pro`) showing the iconic white-round-head ink-outlined comic stickman inside a rich 7-pillar 3D PBR world.
+    2. Generate 4 × 8s `9:16` clips (`veo-3.1-fast`, Scene 1 via `flow-frame-to-video` from the master plate, Scenes 2–4 via `flow-ingredients-to-video` referencing the master plate — zero morphing, 100% character continuity, zero text inside AI clips!).
+    3. Synthesize `en-US-AndrewNeural` voiceover (`+22%` rate) + synced playful marimba/pluck underscore + beat-locked Foley SFX mastered to `-14 LUFS` (`scripts/synth_ricks_ships_audio.py`).
+    4. Upscale Lanczos to `1080×1920`, `30 fps`, apply unified 7-pillar ACES color grade, burn 1–2 word popping `@RicksClips3000` ASS captions with crimson/gold emphasis, strip metadata (`-map_metadata -1`) (`scripts/assemble_ricks_ships.py`).
+  - Completed Broadcast Master EP 01: `styles/ricks-clips/ep01-why-ships-are-red/Why_Every_Ship_Bottom_Is_Painted_Red_1080p.mp4` (`30.60s`, `1080×1920`, `30 fps`, `-14 LUFS`)!
 - **Prompt Vault:**
   - `prompts/reas-reverse-engineer-prompts.md` (REAS V1, V2 & 10-Category Critique)
   - `prompts/channel-clone-12step-prompts.md` (12-Step Channel Cloner, Timecoded Visual Lock, Branding & Thumbnail SEO)

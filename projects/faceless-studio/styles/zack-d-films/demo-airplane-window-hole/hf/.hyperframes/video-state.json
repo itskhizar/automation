@@ -1,0 +1,569 @@
+{
+  "version": 1,
+  "historyId": "4e7dcae5-71c7-4f9a-aad1-a8cd631945b9",
+  "currentRevision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\7a\\7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\90\\90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "assets/audio/master_mix.mp3": {
+      "hash": "b47f55250e52896744c719c329c18bf33d1ca132a93e05423d4d6b7b59f0b196",
+      "content": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\b4\\b47f55250e52896744c719c329c18bf33d1ca132a93e05423d4d6b7b59f0b196"
+    },
+    "assets/scene3d.js": {
+      "hash": "b8dd3dd6dad1c8743725a98fd034a7f7d7783a262a472206d14f5fd97b442794",
+      "content": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\b8\\b8dd3dd6dad1c8743725a98fd034a7f7d7783a262a472206d14f5fd97b442794"
+    },
+    "assets/vendor/RoomEnvironment.js": {
+      "hash": "e44bf6e0fcf425225219489c421210da35231931e3b829dfcf6f1d5851595389",
+      "content": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\e4\\e44bf6e0fcf425225219489c421210da35231931e3b829dfcf6f1d5851595389"
+    },
+    "assets/vendor/RoundedBoxGeometry.js": {
+      "hash": "c5feab96123858ed8823c889b238dc8734adab7e760e3cfd21e7f3f2f3e348e3",
+      "content": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\c5\\c5feab96123858ed8823c889b238dc8734adab7e760e3cfd21e7f3f2f3e348e3"
+    },
+    "assets/vendor/three.module.js": {
+      "hash": "39285d39d35cc2200d6f702a4ecdd72289ee905fdc47efee823b3b254221e25d",
+      "content": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\39\\39285d39d35cc2200d6f702a4ecdd72289ee905fdc47efee823b3b254221e25d"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "b562b5bc86963625200e2117400e01239827e917882d77b2f5be9d33e5dc2d6d",
+      "content": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\b5\\b562b5bc86963625200e2117400e01239827e917882d77b2f5be9d33e5dc2d6d"
+    },
+    "meta.json": {
+      "hash": "9fe1d3e4ea9705d159be090f7abca0986b8e1ed59ff1b3544b0c1f314a41c88b",
+      "content": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\9f\\9fe1d3e4ea9705d159be090f7abca0986b8e1ed59ff1b3544b0c1f314a41c88b"
+    },
+    "package.json": {
+      "hash": "f1dbb94d928d3ad1276a821aaf724cc17f79b89d04c29ae1cad7f691499845f2",
+      "content": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\f1\\f1dbb94d928d3ad1276a821aaf724cc17f79b89d04c29ae1cad7f691499845f2"
+    },
+    "assets/vendor/three.core.js": {
+      "hash": "d1b39908842386771ba74ea324af1e0e9778f9c3667a95fb2e4bef07038519a7",
+      "content": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\d1\\d1b39908842386771ba74ea324af1e0e9778f9c3667a95fb2e4bef07038519a7"
+    }
+  },
+  "revisions": {
+    "4e3c525e-4770-42e3-a840-1ea2bceb3001": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798651518910,
+      "endedAt": 1798651518923,
+      "files": {
+        "assets/vendor/three.core.js": {
+          "before": null,
+          "after": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\d1\\d1b39908842386771ba74ea324af1e0e9778f9c3667a95fb2e4bef07038519a7"
+        },
+        "index.html": {
+          "before": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\4b\\4b20860c416725231de6010b01ca29132479df66693c23e0bda7846180099d73",
+          "after": "C:\\Users\\khiza\\.cache\\hyperframes\\history\\4e7dcae5-71c7-4f9a-aad1-a8cd631945b9\\blobs\\b5\\b562b5bc86963625200e2117400e01239827e917882d77b2f5be9d33e5dc2d6d"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+      "id": "41fbd371-c90b-4e16-99fd-bb3b4ad02e57"
+    },
+    "revisions": {
+      "4e3c525e-4770-42e3-a840-1ea2bceb3001": [
+        {
+          "id": "41fbd371-c90b-4e16-99fd-bb3b4ad02e57",
+          "scope": "project",
+          "report": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\checks\\41fbd371-c90b-4e16-99fd-bb3b4ad02e57.json",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "faces": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1798651530434,
+          "contentHash": "97d12366410e6758e600ff06f5bdc69ec58de808cd9d17980a30adb5fa7403a7",
+          "revision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+          "inputFingerprint": "799bef79098874d904954f1b9c866aed831078e77465eb7b3561cb4b4049897b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "15e785a0-0a4e-437f-94b8-924dfd12cae6",
+        "scope": "project",
+        "report": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\checks\\15e785a0-0a4e-437f-94b8-924dfd12cae6.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "faces": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798651236186,
+        "contentHash": "0440cc7de3a40c52104760c91c95486af255878b1267457ff05e55b564aab200",
+        "revision": null,
+        "inputFingerprint": "b49f047ce0a981962eb6cc4f5084dbb80c4cd05b7618ae7f00f34288e0a09d73",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+      "id": "b3ce182e-5321-48b8-a675-2cbb88dfc352-9"
+    },
+    "revisions": {
+      "4e3c525e-4770-42e3-a840-1ea2bceb3001": [
+        {
+          "scope": "full",
+          "id": "b3ce182e-5321-48b8-a675-2cbb88dfc352-0",
+          "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\b9b90593-787d-4f7f-842d-45495d2d55c2\\frame-00-at-0.8s.png",
+          "time": 0.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798651543544,
+          "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+          "revision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+          "inputFingerprint": "799bef79098874d904954f1b9c866aed831078e77465eb7b3561cb4b4049897b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b3ce182e-5321-48b8-a675-2cbb88dfc352-1",
+          "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\b9b90593-787d-4f7f-842d-45495d2d55c2\\frame-01-at-3.6s.png",
+          "time": 3.6,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798651543546,
+          "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+          "revision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+          "inputFingerprint": "799bef79098874d904954f1b9c866aed831078e77465eb7b3561cb4b4049897b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b3ce182e-5321-48b8-a675-2cbb88dfc352-2",
+          "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\b9b90593-787d-4f7f-842d-45495d2d55c2\\frame-02-at-7.5s.png",
+          "time": 7.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798651543547,
+          "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+          "revision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+          "inputFingerprint": "799bef79098874d904954f1b9c866aed831078e77465eb7b3561cb4b4049897b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b3ce182e-5321-48b8-a675-2cbb88dfc352-3",
+          "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\b9b90593-787d-4f7f-842d-45495d2d55c2\\frame-03-at-11s.png",
+          "time": 11,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798651543549,
+          "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+          "revision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+          "inputFingerprint": "799bef79098874d904954f1b9c866aed831078e77465eb7b3561cb4b4049897b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b3ce182e-5321-48b8-a675-2cbb88dfc352-4",
+          "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\b9b90593-787d-4f7f-842d-45495d2d55c2\\frame-04-at-16.8s.png",
+          "time": 16.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798651543550,
+          "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+          "revision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+          "inputFingerprint": "799bef79098874d904954f1b9c866aed831078e77465eb7b3561cb4b4049897b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b3ce182e-5321-48b8-a675-2cbb88dfc352-5",
+          "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\b9b90593-787d-4f7f-842d-45495d2d55c2\\frame-05-at-19.9s.png",
+          "time": 19.9,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798651543552,
+          "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+          "revision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+          "inputFingerprint": "799bef79098874d904954f1b9c866aed831078e77465eb7b3561cb4b4049897b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b3ce182e-5321-48b8-a675-2cbb88dfc352-6",
+          "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\b9b90593-787d-4f7f-842d-45495d2d55c2\\frame-06-at-22.3s.png",
+          "time": 22.3,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798651543554,
+          "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+          "revision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+          "inputFingerprint": "799bef79098874d904954f1b9c866aed831078e77465eb7b3561cb4b4049897b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b3ce182e-5321-48b8-a675-2cbb88dfc352-7",
+          "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\b9b90593-787d-4f7f-842d-45495d2d55c2\\frame-07-at-24.8s.png",
+          "time": 24.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798651543555,
+          "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+          "revision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+          "inputFingerprint": "799bef79098874d904954f1b9c866aed831078e77465eb7b3561cb4b4049897b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b3ce182e-5321-48b8-a675-2cbb88dfc352-8",
+          "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\b9b90593-787d-4f7f-842d-45495d2d55c2\\frame-08-at-28.2s.png",
+          "time": 28.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798651543557,
+          "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+          "revision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+          "inputFingerprint": "799bef79098874d904954f1b9c866aed831078e77465eb7b3561cb4b4049897b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b3ce182e-5321-48b8-a675-2cbb88dfc352-9",
+          "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\b9b90593-787d-4f7f-842d-45495d2d55c2\\frame-09-at-29.75s.png",
+          "time": 29.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798651543559,
+          "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+          "revision": "4e3c525e-4770-42e3-a840-1ea2bceb3001",
+          "inputFingerprint": "799bef79098874d904954f1b9c866aed831078e77465eb7b3561cb4b4049897b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "372696be-46d8-4466-b7dd-428b2a794e15-0",
+        "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\8f3c076f-aae6-4fd9-9207-26a798f12558\\frame-00-at-0.8s.png",
+        "time": 0.8,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798651253197,
+        "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+        "revision": null,
+        "inputFingerprint": "b49f047ce0a981962eb6cc4f5084dbb80c4cd05b7618ae7f00f34288e0a09d73",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "372696be-46d8-4466-b7dd-428b2a794e15-1",
+        "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\8f3c076f-aae6-4fd9-9207-26a798f12558\\frame-01-at-3.6s.png",
+        "time": 3.6,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798651253197,
+        "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+        "revision": null,
+        "inputFingerprint": "b49f047ce0a981962eb6cc4f5084dbb80c4cd05b7618ae7f00f34288e0a09d73",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "372696be-46d8-4466-b7dd-428b2a794e15-2",
+        "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\8f3c076f-aae6-4fd9-9207-26a798f12558\\frame-02-at-7.5s.png",
+        "time": 7.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798651253197,
+        "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+        "revision": null,
+        "inputFingerprint": "b49f047ce0a981962eb6cc4f5084dbb80c4cd05b7618ae7f00f34288e0a09d73",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "372696be-46d8-4466-b7dd-428b2a794e15-3",
+        "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\8f3c076f-aae6-4fd9-9207-26a798f12558\\frame-03-at-11s.png",
+        "time": 11,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798651253198,
+        "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+        "revision": null,
+        "inputFingerprint": "b49f047ce0a981962eb6cc4f5084dbb80c4cd05b7618ae7f00f34288e0a09d73",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "372696be-46d8-4466-b7dd-428b2a794e15-4",
+        "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\8f3c076f-aae6-4fd9-9207-26a798f12558\\frame-04-at-16.8s.png",
+        "time": 16.8,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798651253198,
+        "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+        "revision": null,
+        "inputFingerprint": "b49f047ce0a981962eb6cc4f5084dbb80c4cd05b7618ae7f00f34288e0a09d73",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "372696be-46d8-4466-b7dd-428b2a794e15-5",
+        "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\8f3c076f-aae6-4fd9-9207-26a798f12558\\frame-05-at-19.9s.png",
+        "time": 19.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798651253199,
+        "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+        "revision": null,
+        "inputFingerprint": "b49f047ce0a981962eb6cc4f5084dbb80c4cd05b7618ae7f00f34288e0a09d73",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "372696be-46d8-4466-b7dd-428b2a794e15-6",
+        "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\8f3c076f-aae6-4fd9-9207-26a798f12558\\frame-06-at-22.3s.png",
+        "time": 22.3,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798651253200,
+        "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+        "revision": null,
+        "inputFingerprint": "b49f047ce0a981962eb6cc4f5084dbb80c4cd05b7618ae7f00f34288e0a09d73",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "372696be-46d8-4466-b7dd-428b2a794e15-7",
+        "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\8f3c076f-aae6-4fd9-9207-26a798f12558\\frame-07-at-24.8s.png",
+        "time": 24.8,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798651253201,
+        "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+        "revision": null,
+        "inputFingerprint": "b49f047ce0a981962eb6cc4f5084dbb80c4cd05b7618ae7f00f34288e0a09d73",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "372696be-46d8-4466-b7dd-428b2a794e15-8",
+        "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\8f3c076f-aae6-4fd9-9207-26a798f12558\\frame-08-at-28.2s.png",
+        "time": 28.2,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798651253202,
+        "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+        "revision": null,
+        "inputFingerprint": "b49f047ce0a981962eb6cc4f5084dbb80c4cd05b7618ae7f00f34288e0a09d73",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "372696be-46d8-4466-b7dd-428b2a794e15-9",
+        "image": "C:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\hf\\.hyperframes\\artifacts\\snapshots\\8f3c076f-aae6-4fd9-9207-26a798f12558\\frame-09-at-29.75s.png",
+        "time": 29.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798651253203,
+        "contentHash": "5943595a5ec5fea67546a9888dde2d31c938ca7e015055aa2e6cea6d7ce6d974",
+        "revision": null,
+        "inputFingerprint": "b49f047ce0a981962eb6cc4f5084dbb80c4cd05b7618ae7f00f34288e0a09d73",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  }
+}

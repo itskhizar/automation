@@ -1,0 +1,14 @@
+# Storyboard — Why Skyscrapers Hide A 660-Ton Golden Ball (`@RicksClips3000` Style)
+
+- **Format:** `9:16` Vertical (`1080×1920`), `30.00s`, `30 fps`, `-14 LUFS`
+- **Voiceover:** `en-US-BrianNeural` (`+14%` rate, `28.41s` VO + `1.59s` punchline tail)
+- **Visual Anchor:** `assets/character_sheet_ricks.jpg` (2D hand-drawn pure-white circular-head comic stickmen with thick black ink outlines inside vibrant stylized 3D worlds)
+- **Engine:** Google Flow (`veo-3.1-fast`, `flow-ingredients-to-video`) + Local FFmpeg unified ACES color grade + synced bold white `@RicksClips3000` captions
+
+| Scene | Cut Range | Dur | Narration Beat | Visual Action & Camera Move (`shot-director`) |
+| :---: | :---: | :---: | :--- | :--- |
+| **1** | `0.00–7.90s` | `7.90s` | *"He hung a 600-ton golden ball inside the top of a skyscraper. His rival laughed, and built his tower rock-solid out of rigid steel."* | Sunlit panoramic glass atrium: blue-hard-hat stickman engineer presents colossal swaying 660-ton golden sphere while sipping coffee; black-top-hat rival laughs mockingly pointing toward his rigid dark-steel skyscraper outside. Slow dolly-in + gentle upward tilt. |
+| **2** | `7.90–13.35s` | `5.45s` | *"Everyone trusted the stiff skyscraper—until a 100-mile-per-hour super typhoon slammed the city."* | Sweeping aerial 3D city skyline: storm clouds roll in fast, howling diagonal typhoon rain and dark gusts slam both towers as the top-hat rival watches nervously from his rigid dark-steel penthouse. Dramatic crane/dolly sweep. |
+| **3** | `13.35–17.60s` | `4.25s` | *"You see, when hurricane winds push a rigid building, it cracks like a dry twig."* | Tense low-angle shot of the rival's dark rigid steel skyscraper bending dangerously in howling winds; bright glowing stress fractures and sparks crack across rigid structural beams as the top-hat rival panics with huge cartoon circle eyes. Rapid push-in with slight tension shake. |
+| **4** | `17.60–22.75s` | `5.15s` | *"But inside his tower, the giant golden pendulum swings the opposite way—canceling the force."* | Hero glass atrium cutaway: howling typhoon rages outside the rain-streaked glass while the colossal 660-ton brushed-gold pendulum swings smoothly and powerfully in the opposite direction on heavy braided steel cables & dampers, stabilizing the floor completely. Smooth sweeping lateral tracking shot. |
+| **5** | `22.75–30.00s` | `7.25s` | *"So he finishes his coffee without spilling a drop—while the stronger tower next door snaps straight in half."* | Classic Rick's Clips punchline: calm blue-hard-hat stickman engineer sits serenely at the sunlit/clearing glass penthouse sipping his steady coffee mug with a smug deadpan grin while right outside the panoramic window behind him, the rival's rigid dark-steel tower dramatically snaps in half with a comic cloud of dust & debris as the startled top-hat rival waves his stick arms! Static composed hero frame → slow punchline push-in. |

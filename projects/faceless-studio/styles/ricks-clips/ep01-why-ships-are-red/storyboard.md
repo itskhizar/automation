@@ -1,0 +1,17 @@
+# Storyboard — EP 01: Why Every Ship Bottom Is Painted Red 🚢
+- **Style:** `@RicksClips3000` (2D ink-outlined round-head comic stickman characters inside vibrant stylized 3D worlds)
+- **Engine:** Google Flow (`nano-banana-pro` master style plate + 4 × `veo-3.1-fast` 8s `9:16` clips via `flow-ingredients-to-video` + `edge-tts` + procedural SFX + FFmpeg bold word captions)
+- **Target Audience:** USA / Global English (`en-US`), High-Retention 30s Short
+
+## Locked 7-Pillar Visual & Character Anchor (Repeated Verbatim Across All 4 Scenes)
+- **Hero Character:** Clever young shipyard painter drawn as a stylized 3D-lit comic stickman with a crisp pure-white circular head, thick black ink outline, expressive comic eyes and smug grin, blue-and-white striped sailor cap, teal canvas overalls, and slender dark articulated stick arms and legs.
+- **Rival Character:** Pompous rich ship captain comic stickman with a round pure-white head, thick black ink outline, black-and-gold naval peaked cap, fancy gold-buttoned navy-and-gold coat, and slender dark stick limbs.
+- **7 Pillars:** Vibrant stylized 3D cel-shaded PBR surfaces (riveted steel hull, matte painted crimson anti-fouling coat, glossy ocean water, weathered dock wood); soft grounded contact shadows & ambient occlusion; locked bright golden-afternoon sunlit HDRI lighting from upper-right with cool cerulean sky fill; crisp specular water & hull reflections; gentle volumetric coastal mist & underwater sunlit god rays; subtle floating dock dust / ocean spray / underwater bubbles; unified vibrant ACES filmic color grading (rich cobalt blue, vivid crimson red `#C81E1E`, sunlit warm gold). Zero on-screen text or watermarks.
+
+## 4-Scene Shot List (`30.0s` Final Cut)
+| Scene | Target Cut | Script Beat | Camera Move (`shot-director`) | Start → End Blocking |
+| :---: | :---: | :--- | :--- | :--- |
+| **01** | `0.0s–7.5s` | Hook: Hero paints giant ship hull bright crimson red; rich captain laughs beside spotless white hull | Low-angle slow dolly-in rising up along giant towering steel ship hull in sunlit drydock | Starts on painter brushing vivid red coat on lower hull → camera tilts/glides smoothly to pompous captain pointing and laughing beside a gleaming white hull |
+| **02** | `7.5s–15.0s` | Twist: Underwater cutaway — barnacles & green algae swarm the rival's pure-white hull | Smooth vertical pedestal dip from sunny turquoise ocean surface down beneath the waterline | Starts on white ship slicing ocean surface → dips smoothly underwater as dense crusty white barnacles & waving green algae rapidly encrust the white bottom, churning heavy drag bubbles |
+| **03** | `15.0s–22.5s` | Science Secret: Crimson copper-oxide shield repels barnacles underwater | Smooth dynamic underwater tracking sweep alongside moving bright-red ship hull | Gleaming bright crimson-red lower hull slices smoothly through sunlit sapphire water; subtle glowing red-copper shimmer ripples across the paint as barnacles bounce away in streaming bubbles |
+| **04** | `22.5s–30.0s` | Bonus Payoff: Plimsoll waterline sinks under cargo + Hero thumbs-up vs sluggish rival | Sweeping cinematic 3/4 wide pull-back along loaded cargo ship at golden hour | Massive container-stacked ship settles down so bright red waterline meets sparkling ocean waves; clever striped-cap stickman painter gives smug thumbs-up at deck rail as slow barnacle-crusted white ship trails behind |

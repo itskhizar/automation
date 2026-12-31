@@ -1,0 +1,767 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+22%",
+  "pitch": "+0Hz",
+  "word_count": 108,
+  "duration_s": 30.172,
+  "master_wav": "c:\\research_automation\\projects\\faceless-studio\\styles\\ricks-clips\\ep01-why-ships-are-red\\audio\\voiceover_master.wav",
+  "srt_path": "c:\\research_automation\\projects\\faceless-studio\\styles\\ricks-clips\\ep01-why-ships-are-red\\audio\\voiceover.srt",
+  "words": [
+    {
+      "word": "He",
+      "start_ms": 100,
+      "end_ms": 243,
+      "start_s": 0.1,
+      "end_s": 0.243
+    },
+    {
+      "word": "painted",
+      "start_ms": 253,
+      "end_ms": 509,
+      "start_s": 0.253,
+      "end_s": 0.509
+    },
+    {
+      "word": "the",
+      "start_ms": 520,
+      "end_ms": 581,
+      "start_s": 0.52,
+      "end_s": 0.581
+    },
+    {
+      "word": "bottom",
+      "start_ms": 591,
+      "end_ms": 857,
+      "start_s": 0.591,
+      "end_s": 0.857
+    },
+    {
+      "word": "of",
+      "start_ms": 868,
+      "end_ms": 919,
+      "start_s": 0.868,
+      "end_s": 0.919
+    },
+    {
+      "word": "a",
+      "start_ms": 929,
+      "end_ms": 1000,
+      "start_s": 0.929,
+      "end_s": 1.0
+    },
+    {
+      "word": "brand-new",
+      "start_ms": 1011,
+      "end_ms": 1431,
+      "start_s": 1.011,
+      "end_s": 1.431
+    },
+    {
+      "word": "white",
+      "start_ms": 1442,
+      "end_ms": 1657,
+      "start_s": 1.442,
+      "end_s": 1.657
+    },
+    {
+      "word": "cargo",
+      "start_ms": 1667,
+      "end_ms": 2005,
+      "start_s": 1.667,
+      "end_s": 2.005
+    },
+    {
+      "word": "ship",
+      "start_ms": 2016,
+      "end_ms": 2231,
+      "start_s": 2.016,
+      "end_s": 2.231
+    },
+    {
+      "word": "bright",
+      "start_ms": 2261,
+      "end_ms": 2506,
+      "start_s": 2.261,
+      "end_s": 2.506
+    },
+    {
+      "word": "blood",
+      "start_ms": 2518,
+      "end_ms": 2743,
+      "start_s": 2.518,
+      "end_s": 2.743
+    },
+    {
+      "word": "red",
+      "start_ms": 2753,
+      "end_ms": 2988,
+      "start_s": 2.753,
+      "end_s": 2.988
+    },
+    {
+      "word": "His",
+      "start_ms": 3277,
+      "end_ms": 3451,
+      "start_s": 3.277,
+      "end_s": 3.451
+    },
+    {
+      "word": "rich",
+      "start_ms": 3461,
+      "end_ms": 3655,
+      "start_s": 3.461,
+      "end_s": 3.655
+    },
+    {
+      "word": "captain",
+      "start_ms": 3666,
+      "end_ms": 3983,
+      "start_s": 3.666,
+      "end_s": 3.983
+    },
+    {
+      "word": "laughed",
+      "start_ms": 3994,
+      "end_ms": 4291,
+      "start_s": 3.994,
+      "end_s": 4.291
+    },
+    {
+      "word": "and",
+      "start_ms": 4527,
+      "end_ms": 4588,
+      "start_s": 4.527,
+      "end_s": 4.588
+    },
+    {
+      "word": "left",
+      "start_ms": 4599,
+      "end_ms": 4773,
+      "start_s": 4.599,
+      "end_s": 4.773
+    },
+    {
+      "word": "his",
+      "start_ms": 4783,
+      "end_ms": 4936,
+      "start_s": 4.783,
+      "end_s": 4.936
+    },
+    {
+      "word": "own",
+      "start_ms": 4947,
+      "end_ms": 5121,
+      "start_s": 4.947,
+      "end_s": 5.121
+    },
+    {
+      "word": "ship's",
+      "start_ms": 5131,
+      "end_ms": 5387,
+      "start_s": 5.131,
+      "end_s": 5.387
+    },
+    {
+      "word": "hull",
+      "start_ms": 5398,
+      "end_ms": 5582,
+      "start_s": 5.398,
+      "end_s": 5.582
+    },
+    {
+      "word": "gleaming",
+      "start_ms": 5593,
+      "end_ms": 5920,
+      "start_s": 5.593,
+      "end_s": 5.92
+    },
+    {
+      "word": "spotless",
+      "start_ms": 5931,
+      "end_ms": 6310,
+      "start_s": 5.931,
+      "end_s": 6.31
+    },
+    {
+      "word": "white",
+      "start_ms": 6320,
+      "end_ms": 6627,
+      "start_s": 6.32,
+      "end_s": 6.627
+    },
+    {
+      "word": "Out",
+      "start_ms": 6925,
+      "end_ms": 7129,
+      "start_s": 6.925,
+      "end_s": 7.129
+    },
+    {
+      "word": "at",
+      "start_ms": 7140,
+      "end_ms": 7191,
+      "start_s": 7.14,
+      "end_s": 7.191
+    },
+    {
+      "word": "sea",
+      "start_ms": 7201,
+      "end_ms": 7498,
+      "start_s": 7.201,
+      "end_s": 7.498
+    },
+    {
+      "word": "both",
+      "start_ms": 7642,
+      "end_ms": 7816,
+      "start_s": 7.642,
+      "end_s": 7.816
+    },
+    {
+      "word": "ships",
+      "start_ms": 7826,
+      "end_ms": 8051,
+      "start_s": 7.826,
+      "end_s": 8.051
+    },
+    {
+      "word": "looked",
+      "start_ms": 8062,
+      "end_ms": 8215,
+      "start_s": 8.062,
+      "end_s": 8.215
+    },
+    {
+      "word": "fine",
+      "start_ms": 8226,
+      "end_ms": 8441,
+      "start_s": 8.226,
+      "end_s": 8.441
+    },
+    {
+      "word": "from",
+      "start_ms": 8451,
+      "end_ms": 8563,
+      "start_s": 8.451,
+      "end_s": 8.563
+    },
+    {
+      "word": "above",
+      "start_ms": 8574,
+      "end_ms": 8922,
+      "start_s": 8.574,
+      "end_s": 8.922
+    },
+    {
+      "word": "Until",
+      "start_ms": 9220,
+      "end_ms": 9517,
+      "start_s": 9.22,
+      "end_s": 9.517
+    },
+    {
+      "word": "thousands",
+      "start_ms": 9527,
+      "end_ms": 9906,
+      "start_s": 9.527,
+      "end_s": 9.906
+    },
+    {
+      "word": "of",
+      "start_ms": 9916,
+      "end_ms": 9987,
+      "start_s": 9.916,
+      "end_s": 9.987
+    },
+    {
+      "word": "crusty",
+      "start_ms": 9998,
+      "end_ms": 10346,
+      "start_s": 9.998,
+      "end_s": 10.346
+    },
+    {
+      "word": "barnacles",
+      "start_ms": 10357,
+      "end_ms": 10838,
+      "start_s": 10.357,
+      "end_s": 10.838
+    },
+    {
+      "word": "and",
+      "start_ms": 10849,
+      "end_ms": 10930,
+      "start_s": 10.849,
+      "end_s": 10.93
+    },
+    {
+      "word": "slimy",
+      "start_ms": 10941,
+      "end_ms": 11309,
+      "start_s": 10.941,
+      "end_s": 11.309
+    },
+    {
+      "word": "algae",
+      "start_ms": 11320,
+      "end_ms": 11606,
+      "start_s": 11.32,
+      "end_s": 11.606
+    },
+    {
+      "word": "swarmed",
+      "start_ms": 11617,
+      "end_ms": 11955,
+      "start_s": 11.617,
+      "end_s": 11.955
+    },
+    {
+      "word": "the",
+      "start_ms": 11966,
+      "end_ms": 12027,
+      "start_s": 11.966,
+      "end_s": 12.027
+    },
+    {
+      "word": "captain's",
+      "start_ms": 12037,
+      "end_ms": 12426,
+      "start_s": 12.037,
+      "end_s": 12.426
+    },
+    {
+      "word": "spotless",
+      "start_ms": 12437,
+      "end_ms": 12836,
+      "start_s": 12.437,
+      "end_s": 12.836
+    },
+    {
+      "word": "white",
+      "start_ms": 12847,
+      "end_ms": 13021,
+      "start_s": 12.847,
+      "end_s": 13.021
+    },
+    {
+      "word": "hull",
+      "start_ms": 13031,
+      "end_ms": 13256,
+      "start_s": 13.031,
+      "end_s": 13.256
+    },
+    {
+      "word": "dragging",
+      "start_ms": 13502,
+      "end_ms": 13819,
+      "start_s": 13.502,
+      "end_s": 13.819
+    },
+    {
+      "word": "it",
+      "start_ms": 13830,
+      "end_ms": 13881,
+      "start_s": 13.83,
+      "end_s": 13.881
+    },
+    {
+      "word": "to",
+      "start_ms": 13892,
+      "end_ms": 13994,
+      "start_s": 13.892,
+      "end_s": 13.994
+    },
+    {
+      "word": "a",
+      "start_ms": 14004,
+      "end_ms": 14065,
+      "start_s": 14.004,
+      "end_s": 14.065
+    },
+    {
+      "word": "crawl",
+      "start_ms": 14076,
+      "end_ms": 14414,
+      "start_s": 14.076,
+      "end_s": 14.414
+    },
+    {
+      "word": "Meanwhile",
+      "start_ms": 14711,
+      "end_ms": 15243,
+      "start_s": 14.711,
+      "end_s": 15.243
+    },
+    {
+      "word": "the",
+      "start_ms": 15388,
+      "end_ms": 15449,
+      "start_s": 15.388,
+      "end_s": 15.449
+    },
+    {
+      "word": "red",
+      "start_ms": 15459,
+      "end_ms": 15622,
+      "start_s": 15.459,
+      "end_s": 15.622
+    },
+    {
+      "word": "paint",
+      "start_ms": 15634,
+      "end_ms": 15828,
+      "start_s": 15.634,
+      "end_s": 15.828
+    },
+    {
+      "word": "wasn't",
+      "start_ms": 15838,
+      "end_ms": 16022,
+      "start_s": 15.838,
+      "end_s": 16.022
+    },
+    {
+      "word": "for",
+      "start_ms": 16033,
+      "end_ms": 16135,
+      "start_s": 16.033,
+      "end_s": 16.135
+    },
+    {
+      "word": "style",
+      "start_ms": 16146,
+      "end_ms": 16525,
+      "start_s": 16.146,
+      "end_s": 16.525
+    },
+    {
+      "word": "It",
+      "start_ms": 16822,
+      "end_ms": 16965,
+      "start_s": 16.822,
+      "end_s": 16.965
+    },
+    {
+      "word": "was",
+      "start_ms": 16976,
+      "end_ms": 17098,
+      "start_s": 16.976,
+      "end_s": 17.098
+    },
+    {
+      "word": "loaded",
+      "start_ms": 17109,
+      "end_ms": 17344,
+      "start_s": 17.109,
+      "end_s": 17.344
+    },
+    {
+      "word": "with",
+      "start_ms": 17355,
+      "end_ms": 17447,
+      "start_s": 17.355,
+      "end_s": 17.447
+    },
+    {
+      "word": "toxic",
+      "start_ms": 17457,
+      "end_ms": 17825,
+      "start_s": 17.457,
+      "end_s": 17.825
+    },
+    {
+      "word": "copper",
+      "start_ms": 17836,
+      "end_ms": 18163,
+      "start_s": 17.836,
+      "end_s": 18.163
+    },
+    {
+      "word": "oxide",
+      "start_ms": 18175,
+      "end_ms": 18656,
+      "start_s": 18.175,
+      "end_s": 18.656
+    },
+    {
+      "word": "forming",
+      "start_ms": 18912,
+      "end_ms": 19157,
+      "start_s": 18.912,
+      "end_s": 19.157
+    },
+    {
+      "word": "an",
+      "start_ms": 19168,
+      "end_ms": 19219,
+      "start_s": 19.168,
+      "end_s": 19.219
+    },
+    {
+      "word": "invisible",
+      "start_ms": 19230,
+      "end_ms": 19680,
+      "start_s": 19.23,
+      "end_s": 19.68
+    },
+    {
+      "word": "underwater",
+      "start_ms": 19691,
+      "end_ms": 20111,
+      "start_s": 19.691,
+      "end_s": 20.111
+    },
+    {
+      "word": "shield",
+      "start_ms": 20121,
+      "end_ms": 20407,
+      "start_s": 20.121,
+      "end_s": 20.407
+    },
+    {
+      "word": "that",
+      "start_ms": 20429,
+      "end_ms": 20521,
+      "start_s": 20.429,
+      "end_s": 20.521
+    },
+    {
+      "word": "repelled",
+      "start_ms": 20531,
+      "end_ms": 20858,
+      "start_s": 20.531,
+      "end_s": 20.858
+    },
+    {
+      "word": "barnacles",
+      "start_ms": 20869,
+      "end_ms": 21360,
+      "start_s": 20.869,
+      "end_s": 21.36
+    },
+    {
+      "word": "and",
+      "start_ms": 21381,
+      "end_ms": 21473,
+      "start_s": 21.381,
+      "end_s": 21.473
+    },
+    {
+      "word": "saved",
+      "start_ms": 21484,
+      "end_ms": 21781,
+      "start_s": 21.484,
+      "end_s": 21.781
+    },
+    {
+      "word": "millions",
+      "start_ms": 21791,
+      "end_ms": 22149,
+      "start_s": 21.791,
+      "end_s": 22.149
+    },
+    {
+      "word": "in",
+      "start_ms": 22160,
+      "end_ms": 22231,
+      "start_s": 22.16,
+      "end_s": 22.231
+    },
+    {
+      "word": "fuel",
+      "start_ms": 22242,
+      "end_ms": 22600,
+      "start_s": 22.242,
+      "end_s": 22.6
+    },
+    {
+      "word": "Even",
+      "start_ms": 22898,
+      "end_ms": 23154,
+      "start_s": 22.898,
+      "end_s": 23.154
+    },
+    {
+      "word": "better",
+      "start_ms": 23164,
+      "end_ms": 23430,
+      "start_s": 23.164,
+      "end_s": 23.43
+    },
+    {
+      "word": "when",
+      "start_ms": 23615,
+      "end_ms": 23717,
+      "start_s": 23.615,
+      "end_s": 23.717
+    },
+    {
+      "word": "cargo",
+      "start_ms": 23728,
+      "end_ms": 24076,
+      "start_s": 23.728,
+      "end_s": 24.076
+    },
+    {
+      "word": "loaded",
+      "start_ms": 24086,
+      "end_ms": 24362,
+      "start_s": 24.086,
+      "end_s": 24.362
+    },
+    {
+      "word": "up",
+      "start_ms": 24373,
+      "end_ms": 24516,
+      "start_s": 24.373,
+      "end_s": 24.516
+    },
+    {
+      "word": "that",
+      "start_ms": 24722,
+      "end_ms": 24875,
+      "start_s": 24.722,
+      "end_s": 24.875
+    },
+    {
+      "word": "red",
+      "start_ms": 24886,
+      "end_ms": 25070,
+      "start_s": 24.886,
+      "end_s": 25.07
+    },
+    {
+      "word": "line",
+      "start_ms": 25080,
+      "end_ms": 25305,
+      "start_s": 25.08,
+      "end_s": 25.305
+    },
+    {
+      "word": "sank",
+      "start_ms": 25316,
+      "end_ms": 25572,
+      "start_s": 25.316,
+      "end_s": 25.572
+    },
+    {
+      "word": "to",
+      "start_ms": 25582,
+      "end_ms": 25643,
+      "start_s": 25.582,
+      "end_s": 25.643
+    },
+    {
+      "word": "the",
+      "start_ms": 25654,
+      "end_ms": 25746,
+      "start_s": 25.654,
+      "end_s": 25.746
+    },
+    {
+      "word": "waves",
+      "start_ms": 25756,
+      "end_ms": 26114,
+      "start_s": 25.756,
+      "end_s": 26.114
+    },
+    {
+      "word": "instantly",
+      "start_ms": 26279,
+      "end_ms": 26596,
+      "start_s": 26.279,
+      "end_s": 26.596
+    },
+    {
+      "word": "warning",
+      "start_ms": 26607,
+      "end_ms": 26934,
+      "start_s": 26.607,
+      "end_s": 26.934
+    },
+    {
+      "word": "captains",
+      "start_ms": 26945,
+      "end_ms": 27324,
+      "start_s": 26.945,
+      "end_s": 27.324
+    },
+    {
+      "word": "before",
+      "start_ms": 27334,
+      "end_ms": 27620,
+      "start_s": 27.334,
+      "end_s": 27.62
+    },
+    {
+      "word": "a",
+      "start_ms": 27631,
+      "end_ms": 27672,
+      "start_s": 27.631,
+      "end_s": 27.672
+    },
+    {
+      "word": "ship",
+      "start_ms": 27683,
+      "end_ms": 27949,
+      "start_s": 27.683,
+      "end_s": 27.949
+    },
+    {
+      "word": "overloaded",
+      "start_ms": 27959,
+      "end_ms": 28409,
+      "start_s": 27.959,
+      "end_s": 28.409
+    },
+    {
+      "word": "That's",
+      "start_ms": 28707,
+      "end_ms": 28911,
+      "start_s": 28.707,
+      "end_s": 28.911
+    },
+    {
+      "word": "why",
+      "start_ms": 28922,
+      "end_ms": 29055,
+      "start_s": 28.922,
+      "end_s": 29.055
+    },
+    {
+      "word": "every",
+      "start_ms": 29066,
+      "end_ms": 29250,
+      "start_s": 29.066,
+      "end_s": 29.25
+    },
+    {
+      "word": "ship",
+      "start_ms": 29261,
+      "end_ms": 29496,
+      "start_s": 29.261,
+      "end_s": 29.496
+    },
+    {
+      "word": "bottom",
+      "start_ms": 29506,
+      "end_ms": 29751,
+      "start_s": 29.506,
+      "end_s": 29.751
+    },
+    {
+      "word": "is",
+      "start_ms": 29763,
+      "end_ms": 29875,
+      "start_s": 29.763,
+      "end_s": 29.875
+    },
+    {
+      "word": "red",
+      "start_ms": 29886,
+      "end_ms": 30172,
+      "start_s": 29.886,
+      "end_s": 30.172
+    }
+  ]
+}

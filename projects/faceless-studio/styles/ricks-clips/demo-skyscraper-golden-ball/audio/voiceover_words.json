@@ -1,0 +1,613 @@
+{
+  "voice": "en-US-BrianNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz",
+  "word_count": 86,
+  "duration_s": 28.414,
+  "master_wav": "c:\\research_automation\\projects\\faceless-studio\\styles\\ricks-clips\\demo-skyscraper-golden-ball\\audio\\voiceover_master.wav",
+  "srt_path": "c:\\research_automation\\projects\\faceless-studio\\styles\\ricks-clips\\demo-skyscraper-golden-ball\\audio\\voiceover.srt",
+  "words": [
+    {
+      "word": "He",
+      "start_ms": 100,
+      "end_ms": 268,
+      "start_s": 0.1,
+      "end_s": 0.268
+    },
+    {
+      "word": "hung",
+      "start_ms": 280,
+      "end_ms": 460,
+      "start_s": 0.28,
+      "end_s": 0.46
+    },
+    {
+      "word": "a",
+      "start_ms": 472,
+      "end_ms": 520,
+      "start_s": 0.472,
+      "end_s": 0.52
+    },
+    {
+      "word": "six-hundred-ton",
+      "start_ms": 532,
+      "end_ms": 1409,
+      "start_s": 0.532,
+      "end_s": 1.409
+    },
+    {
+      "word": "golden",
+      "start_ms": 1422,
+      "end_ms": 1782,
+      "start_s": 1.422,
+      "end_s": 1.782
+    },
+    {
+      "word": "ball",
+      "start_ms": 1794,
+      "end_ms": 2094,
+      "start_s": 1.794,
+      "end_s": 2.094
+    },
+    {
+      "word": "inside",
+      "start_ms": 2119,
+      "end_ms": 2539,
+      "start_s": 2.119,
+      "end_s": 2.539
+    },
+    {
+      "word": "the",
+      "start_ms": 2551,
+      "end_ms": 2623,
+      "start_s": 2.551,
+      "end_s": 2.623
+    },
+    {
+      "word": "top",
+      "start_ms": 2636,
+      "end_ms": 2924,
+      "start_s": 2.636,
+      "end_s": 2.924
+    },
+    {
+      "word": "of",
+      "start_ms": 2936,
+      "end_ms": 3008,
+      "start_s": 2.936,
+      "end_s": 3.008
+    },
+    {
+      "word": "a",
+      "start_ms": 3020,
+      "end_ms": 3068,
+      "start_s": 3.02,
+      "end_s": 3.068
+    },
+    {
+      "word": "skyscraper",
+      "start_ms": 3080,
+      "end_ms": 3837,
+      "start_s": 3.08,
+      "end_s": 3.837
+    },
+    {
+      "word": "His",
+      "start_ms": 4184,
+      "end_ms": 4424,
+      "start_s": 4.184,
+      "end_s": 4.424
+    },
+    {
+      "word": "rival",
+      "start_ms": 4437,
+      "end_ms": 4761,
+      "start_s": 4.437,
+      "end_s": 4.761
+    },
+    {
+      "word": "laughed",
+      "start_ms": 4773,
+      "end_ms": 5121,
+      "start_s": 4.773,
+      "end_s": 5.121
+    },
+    {
+      "word": "and",
+      "start_ms": 5206,
+      "end_ms": 5314,
+      "start_s": 5.206,
+      "end_s": 5.314
+    },
+    {
+      "word": "built",
+      "start_ms": 5326,
+      "end_ms": 5518,
+      "start_s": 5.326,
+      "end_s": 5.518
+    },
+    {
+      "word": "his",
+      "start_ms": 5530,
+      "end_ms": 5674,
+      "start_s": 5.53,
+      "end_s": 5.674
+    },
+    {
+      "word": "tower",
+      "start_ms": 5687,
+      "end_ms": 6071,
+      "start_s": 5.687,
+      "end_s": 6.071
+    },
+    {
+      "word": "rock-solid",
+      "start_ms": 6083,
+      "end_ms": 6768,
+      "start_s": 6.083,
+      "end_s": 6.768
+    },
+    {
+      "word": "out",
+      "start_ms": 6792,
+      "end_ms": 6936,
+      "start_s": 6.792,
+      "end_s": 6.936
+    },
+    {
+      "word": "of",
+      "start_ms": 6949,
+      "end_ms": 7045,
+      "start_s": 6.949,
+      "end_s": 7.045
+    },
+    {
+      "word": "rigid",
+      "start_ms": 7057,
+      "end_ms": 7321,
+      "start_s": 7.057,
+      "end_s": 7.321
+    },
+    {
+      "word": "steel",
+      "start_ms": 7333,
+      "end_ms": 7717,
+      "start_s": 7.333,
+      "end_s": 7.717
+    },
+    {
+      "word": "Everyone",
+      "start_ms": 8066,
+      "end_ms": 8474,
+      "start_s": 8.066,
+      "end_s": 8.474
+    },
+    {
+      "word": "trusted",
+      "start_ms": 8487,
+      "end_ms": 8871,
+      "start_s": 8.487,
+      "end_s": 8.871
+    },
+    {
+      "word": "the",
+      "start_ms": 8884,
+      "end_ms": 8956,
+      "start_s": 8.884,
+      "end_s": 8.956
+    },
+    {
+      "word": "stiff",
+      "start_ms": 8968,
+      "end_ms": 9232,
+      "start_s": 8.968,
+      "end_s": 9.232
+    },
+    {
+      "word": "skyscraper",
+      "start_ms": 9244,
+      "end_ms": 10013,
+      "start_s": 9.244,
+      "end_s": 10.013
+    },
+    {
+      "word": "until",
+      "start_ms": 10062,
+      "end_ms": 10314,
+      "start_s": 10.062,
+      "end_s": 10.314
+    },
+    {
+      "word": "a",
+      "start_ms": 10326,
+      "end_ms": 10362,
+      "start_s": 10.326,
+      "end_s": 10.362
+    },
+    {
+      "word": "hundred-mile-per-hour",
+      "start_ms": 10374,
+      "end_ms": 11383,
+      "start_s": 10.374,
+      "end_s": 11.383
+    },
+    {
+      "word": "super",
+      "start_ms": 11396,
+      "end_ms": 11780,
+      "start_s": 11.396,
+      "end_s": 11.78
+    },
+    {
+      "word": "typhoon",
+      "start_ms": 11792,
+      "end_ms": 12344,
+      "start_s": 11.792,
+      "end_s": 12.344
+    },
+    {
+      "word": "slammed",
+      "start_ms": 12369,
+      "end_ms": 12753,
+      "start_s": 12.369,
+      "end_s": 12.753
+    },
+    {
+      "word": "the",
+      "start_ms": 12778,
+      "end_ms": 12850,
+      "start_s": 12.778,
+      "end_s": 12.85
+    },
+    {
+      "word": "city",
+      "start_ms": 12862,
+      "end_ms": 13174,
+      "start_s": 12.862,
+      "end_s": 13.174
+    },
+    {
+      "word": "You",
+      "start_ms": 13523,
+      "end_ms": 13703,
+      "start_s": 13.523,
+      "end_s": 13.703
+    },
+    {
+      "word": "see",
+      "start_ms": 13715,
+      "end_ms": 14039,
+      "start_s": 13.715,
+      "end_s": 14.039
+    },
+    {
+      "word": "when",
+      "start_ms": 14064,
+      "end_ms": 14184,
+      "start_s": 14.064,
+      "end_s": 14.184
+    },
+    {
+      "word": "hurricane",
+      "start_ms": 14196,
+      "end_ms": 14748,
+      "start_s": 14.196,
+      "end_s": 14.748
+    },
+    {
+      "word": "winds",
+      "start_ms": 14761,
+      "end_ms": 15073,
+      "start_s": 14.761,
+      "end_s": 15.073
+    },
+    {
+      "word": "push",
+      "start_ms": 15086,
+      "end_ms": 15290,
+      "start_s": 15.086,
+      "end_s": 15.29
+    },
+    {
+      "word": "a",
+      "start_ms": 15302,
+      "end_ms": 15350,
+      "start_s": 15.302,
+      "end_s": 15.35
+    },
+    {
+      "word": "rigid",
+      "start_ms": 15362,
+      "end_ms": 15686,
+      "start_s": 15.362,
+      "end_s": 15.686
+    },
+    {
+      "word": "building",
+      "start_ms": 15699,
+      "end_ms": 16095,
+      "start_s": 15.699,
+      "end_s": 16.095
+    },
+    {
+      "word": "it",
+      "start_ms": 16131,
+      "end_ms": 16215,
+      "start_s": 16.131,
+      "end_s": 16.215
+    },
+    {
+      "word": "cracks",
+      "start_ms": 16227,
+      "end_ms": 16587,
+      "start_s": 16.227,
+      "end_s": 16.587
+    },
+    {
+      "word": "like",
+      "start_ms": 16600,
+      "end_ms": 16756,
+      "start_s": 16.6,
+      "end_s": 16.756
+    },
+    {
+      "word": "a",
+      "start_ms": 16768,
+      "end_ms": 16816,
+      "start_s": 16.768,
+      "end_s": 16.816
+    },
+    {
+      "word": "dry",
+      "start_ms": 16828,
+      "end_ms": 17044,
+      "start_s": 16.828,
+      "end_s": 17.044
+    },
+    {
+      "word": "twig",
+      "start_ms": 17057,
+      "end_ms": 17429,
+      "start_s": 17.057,
+      "end_s": 17.429
+    },
+    {
+      "word": "But",
+      "start_ms": 17778,
+      "end_ms": 17946,
+      "start_s": 17.778,
+      "end_s": 17.946
+    },
+    {
+      "word": "inside",
+      "start_ms": 17958,
+      "end_ms": 18270,
+      "start_s": 17.958,
+      "end_s": 18.27
+    },
+    {
+      "word": "his",
+      "start_ms": 18283,
+      "end_ms": 18451,
+      "start_s": 18.283,
+      "end_s": 18.451
+    },
+    {
+      "word": "tower",
+      "start_ms": 18463,
+      "end_ms": 18943,
+      "start_s": 18.463,
+      "end_s": 18.943
+    },
+    {
+      "word": "the",
+      "start_ms": 18968,
+      "end_ms": 19088,
+      "start_s": 18.968,
+      "end_s": 19.088
+    },
+    {
+      "word": "giant",
+      "start_ms": 19100,
+      "end_ms": 19472,
+      "start_s": 19.1,
+      "end_s": 19.472
+    },
+    {
+      "word": "golden",
+      "start_ms": 19485,
+      "end_ms": 19845,
+      "start_s": 19.485,
+      "end_s": 19.845
+    },
+    {
+      "word": "pendulum",
+      "start_ms": 19857,
+      "end_ms": 20301,
+      "start_s": 19.857,
+      "end_s": 20.301
+    },
+    {
+      "word": "swings",
+      "start_ms": 20314,
+      "end_ms": 20686,
+      "start_s": 20.314,
+      "end_s": 20.686
+    },
+    {
+      "word": "the",
+      "start_ms": 20699,
+      "end_ms": 20819,
+      "start_s": 20.699,
+      "end_s": 20.819
+    },
+    {
+      "word": "opposite",
+      "start_ms": 20843,
+      "end_ms": 21251,
+      "start_s": 20.843,
+      "end_s": 21.251
+    },
+    {
+      "word": "way",
+      "start_ms": 21263,
+      "end_ms": 21491,
+      "start_s": 21.263,
+      "end_s": 21.491
+    },
+    {
+      "word": "canceling",
+      "start_ms": 21552,
+      "end_ms": 22008,
+      "start_s": 21.552,
+      "end_s": 22.008
+    },
+    {
+      "word": "the",
+      "start_ms": 22021,
+      "end_ms": 22105,
+      "start_s": 22.021,
+      "end_s": 22.105
+    },
+    {
+      "word": "force",
+      "start_ms": 22117,
+      "end_ms": 22573,
+      "start_s": 22.117,
+      "end_s": 22.573
+    },
+    {
+      "word": "So",
+      "start_ms": 22922,
+      "end_ms": 23186,
+      "start_s": 22.922,
+      "end_s": 23.186
+    },
+    {
+      "word": "he",
+      "start_ms": 23199,
+      "end_ms": 23283,
+      "start_s": 23.199,
+      "end_s": 23.283
+    },
+    {
+      "word": "finishes",
+      "start_ms": 23295,
+      "end_ms": 23679,
+      "start_s": 23.295,
+      "end_s": 23.679
+    },
+    {
+      "word": "his",
+      "start_ms": 23691,
+      "end_ms": 23859,
+      "start_s": 23.691,
+      "end_s": 23.859
+    },
+    {
+      "word": "coffee",
+      "start_ms": 23872,
+      "end_ms": 24316,
+      "start_s": 23.872,
+      "end_s": 24.316
+    },
+    {
+      "word": "without",
+      "start_ms": 24328,
+      "end_ms": 24688,
+      "start_s": 24.328,
+      "end_s": 24.688
+    },
+    {
+      "word": "spilling",
+      "start_ms": 24701,
+      "end_ms": 25061,
+      "start_s": 24.701,
+      "end_s": 25.061
+    },
+    {
+      "word": "a",
+      "start_ms": 25074,
+      "end_ms": 25110,
+      "start_s": 25.074,
+      "end_s": 25.11
+    },
+    {
+      "word": "drop",
+      "start_ms": 25122,
+      "end_ms": 25482,
+      "start_s": 25.122,
+      "end_s": 25.482
+    },
+    {
+      "word": "while",
+      "start_ms": 25530,
+      "end_ms": 25698,
+      "start_s": 25.53,
+      "end_s": 25.698
+    },
+    {
+      "word": "the",
+      "start_ms": 25711,
+      "end_ms": 25783,
+      "start_s": 25.711,
+      "end_s": 25.783
+    },
+    {
+      "word": "stronger",
+      "start_ms": 25795,
+      "end_ms": 26215,
+      "start_s": 25.795,
+      "end_s": 26.215
+    },
+    {
+      "word": "tower",
+      "start_ms": 26227,
+      "end_ms": 26587,
+      "start_s": 26.227,
+      "end_s": 26.587
+    },
+    {
+      "word": "next",
+      "start_ms": 26600,
+      "end_ms": 26912,
+      "start_s": 26.6,
+      "end_s": 26.912
+    },
+    {
+      "word": "door",
+      "start_ms": 26925,
+      "end_ms": 27177,
+      "start_s": 26.925,
+      "end_s": 27.177
+    },
+    {
+      "word": "snaps",
+      "start_ms": 27189,
+      "end_ms": 27573,
+      "start_s": 27.189,
+      "end_s": 27.573
+    },
+    {
+      "word": "straight",
+      "start_ms": 27586,
+      "end_ms": 27910,
+      "start_s": 27.586,
+      "end_s": 27.91
+    },
+    {
+      "word": "in",
+      "start_ms": 27922,
+      "end_ms": 28042,
+      "start_s": 27.922,
+      "end_s": 28.042
+    },
+    {
+      "word": "half",
+      "start_ms": 28054,
+      "end_ms": 28414,
+      "start_s": 28.054,
+      "end_s": 28.414
+    }
+  ]
+}

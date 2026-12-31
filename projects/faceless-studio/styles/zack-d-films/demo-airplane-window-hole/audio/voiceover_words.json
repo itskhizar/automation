@@ -1,0 +1,648 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz",
+  "word_count": 91,
+  "duration_s": 28.799,
+  "master_wav": "c:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\audio\\voiceover_master.wav",
+  "srt_path": "c:\\research_automation\\projects\\faceless-studio\\styles\\zack-d-films\\demo-airplane-window-hole\\audio\\voiceover.srt",
+  "words": [
+    {
+      "word": "Next",
+      "start_ms": 100,
+      "end_ms": 385,
+      "start_s": 0.1,
+      "end_s": 0.385
+    },
+    {
+      "word": "time",
+      "start_ms": 396,
+      "end_ms": 549,
+      "start_s": 0.396,
+      "end_s": 0.549
+    },
+    {
+      "word": "you",
+      "start_ms": 560,
+      "end_ms": 636,
+      "start_s": 0.56,
+      "end_s": 0.636
+    },
+    {
+      "word": "sit",
+      "start_ms": 648,
+      "end_ms": 878,
+      "start_s": 0.648,
+      "end_s": 0.878
+    },
+    {
+      "word": "by",
+      "start_ms": 889,
+      "end_ms": 987,
+      "start_s": 0.889,
+      "end_s": 0.987
+    },
+    {
+      "word": "an",
+      "start_ms": 999,
+      "end_ms": 1130,
+      "start_s": 0.999,
+      "end_s": 1.13
+    },
+    {
+      "word": "airplane",
+      "start_ms": 1141,
+      "end_ms": 1524,
+      "start_s": 1.141,
+      "end_s": 1.524
+    },
+    {
+      "word": "window",
+      "start_ms": 1536,
+      "end_ms": 1886,
+      "start_s": 1.536,
+      "end_s": 1.886
+    },
+    {
+      "word": "look",
+      "start_ms": 2128,
+      "end_ms": 2248,
+      "start_s": 2.128,
+      "end_s": 2.248
+    },
+    {
+      "word": "near",
+      "start_ms": 2260,
+      "end_ms": 2391,
+      "start_s": 2.26,
+      "end_s": 2.391
+    },
+    {
+      "word": "the",
+      "start_ms": 2402,
+      "end_ms": 2467,
+      "start_s": 2.402,
+      "end_s": 2.467
+    },
+    {
+      "word": "bottom",
+      "start_ms": 2479,
+      "end_ms": 2818,
+      "start_s": 2.479,
+      "end_s": 2.818
+    },
+    {
+      "word": "you'll",
+      "start_ms": 3093,
+      "end_ms": 3191,
+      "start_s": 3.093,
+      "end_s": 3.191
+    },
+    {
+      "word": "spot",
+      "start_ms": 3203,
+      "end_ms": 3411,
+      "start_s": 3.203,
+      "end_s": 3.411
+    },
+    {
+      "word": "a",
+      "start_ms": 3422,
+      "end_ms": 3454,
+      "start_s": 3.422,
+      "end_s": 3.454
+    },
+    {
+      "word": "tiny",
+      "start_ms": 3466,
+      "end_ms": 3751,
+      "start_s": 3.466,
+      "end_s": 3.751
+    },
+    {
+      "word": "hole",
+      "start_ms": 3762,
+      "end_ms": 4101,
+      "start_s": 3.762,
+      "end_s": 4.101
+    },
+    {
+      "word": "It's",
+      "start_ms": 4414,
+      "end_ms": 4622,
+      "start_s": 4.414,
+      "end_s": 4.622
+    },
+    {
+      "word": "not",
+      "start_ms": 4633,
+      "end_ms": 4786,
+      "start_s": 4.633,
+      "end_s": 4.786
+    },
+    {
+      "word": "a",
+      "start_ms": 4797,
+      "end_ms": 4851,
+      "start_s": 4.797,
+      "end_s": 4.851
+    },
+    {
+      "word": "defect",
+      "start_ms": 4863,
+      "end_ms": 5345,
+      "start_s": 4.863,
+      "end_s": 5.345
+    },
+    {
+      "word": "Airplane",
+      "start_ms": 5664,
+      "end_ms": 6113,
+      "start_s": 5.664,
+      "end_s": 6.113
+    },
+    {
+      "word": "windows",
+      "start_ms": 6124,
+      "end_ms": 6463,
+      "start_s": 6.124,
+      "end_s": 6.463
+    },
+    {
+      "word": "actually",
+      "start_ms": 6486,
+      "end_ms": 6880,
+      "start_s": 6.486,
+      "end_s": 6.88
+    },
+    {
+      "word": "use",
+      "start_ms": 6892,
+      "end_ms": 7111,
+      "start_s": 6.892,
+      "end_s": 7.111
+    },
+    {
+      "word": "three",
+      "start_ms": 7122,
+      "end_ms": 7297,
+      "start_s": 7.122,
+      "end_s": 7.297
+    },
+    {
+      "word": "acrylic",
+      "start_ms": 7308,
+      "end_ms": 7636,
+      "start_s": 7.308,
+      "end_s": 7.636
+    },
+    {
+      "word": "panes",
+      "start_ms": 7648,
+      "end_ms": 8042,
+      "start_s": 7.648,
+      "end_s": 8.042
+    },
+    {
+      "word": "At",
+      "start_ms": 8361,
+      "end_ms": 8547,
+      "start_s": 8.361,
+      "end_s": 8.547
+    },
+    {
+      "word": "thirty-six",
+      "start_ms": 8558,
+      "end_ms": 9084,
+      "start_s": 8.558,
+      "end_s": 9.084
+    },
+    {
+      "word": "thousand",
+      "start_ms": 9096,
+      "end_ms": 9381,
+      "start_s": 9.096,
+      "end_s": 9.381
+    },
+    {
+      "word": "feet",
+      "start_ms": 9392,
+      "end_ms": 9666,
+      "start_s": 9.392,
+      "end_s": 9.666
+    },
+    {
+      "word": "outside",
+      "start_ms": 10006,
+      "end_ms": 10400,
+      "start_s": 10.006,
+      "end_s": 10.4
+    },
+    {
+      "word": "air",
+      "start_ms": 10411,
+      "end_ms": 10553,
+      "start_s": 10.411,
+      "end_s": 10.553
+    },
+    {
+      "word": "is",
+      "start_ms": 10565,
+      "end_ms": 10685,
+      "start_s": 10.565,
+      "end_s": 10.685
+    },
+    {
+      "word": "freezing",
+      "start_ms": 10696,
+      "end_ms": 11145,
+      "start_s": 10.696,
+      "end_s": 11.145
+    },
+    {
+      "word": "and",
+      "start_ms": 11157,
+      "end_ms": 11233,
+      "start_s": 11.157,
+      "end_s": 11.233
+    },
+    {
+      "word": "dangerously",
+      "start_ms": 11245,
+      "end_ms": 11771,
+      "start_s": 11.245,
+      "end_s": 11.771
+    },
+    {
+      "word": "thin",
+      "start_ms": 11782,
+      "end_ms": 12110,
+      "start_s": 11.782,
+      "end_s": 12.11
+    },
+    {
+      "word": "while",
+      "start_ms": 12440,
+      "end_ms": 12582,
+      "start_s": 12.44,
+      "end_s": 12.582
+    },
+    {
+      "word": "your",
+      "start_ms": 12593,
+      "end_ms": 12702,
+      "start_s": 12.593,
+      "end_s": 12.702
+    },
+    {
+      "word": "cabin",
+      "start_ms": 12714,
+      "end_ms": 13032,
+      "start_s": 12.714,
+      "end_s": 13.032
+    },
+    {
+      "word": "stays",
+      "start_ms": 13043,
+      "end_ms": 13295,
+      "start_s": 13.043,
+      "end_s": 13.295
+    },
+    {
+      "word": "pressurized",
+      "start_ms": 13306,
+      "end_ms": 13974,
+      "start_s": 13.306,
+      "end_s": 13.974
+    },
+    {
+      "word": "That",
+      "start_ms": 14293,
+      "end_ms": 14479,
+      "start_s": 14.293,
+      "end_s": 14.479
+    },
+    {
+      "word": "tiny",
+      "start_ms": 14490,
+      "end_ms": 14786,
+      "start_s": 14.49,
+      "end_s": 14.786
+    },
+    {
+      "word": "breather",
+      "start_ms": 14797,
+      "end_ms": 15115,
+      "start_s": 14.797,
+      "end_s": 15.115
+    },
+    {
+      "word": "hole",
+      "start_ms": 15126,
+      "end_ms": 15400,
+      "start_s": 15.126,
+      "end_s": 15.4
+    },
+    {
+      "word": "balances",
+      "start_ms": 15411,
+      "end_ms": 15827,
+      "start_s": 15.411,
+      "end_s": 15.827
+    },
+    {
+      "word": "pressure",
+      "start_ms": 15839,
+      "end_ms": 16255,
+      "start_s": 15.839,
+      "end_s": 16.255
+    },
+    {
+      "word": "forcing",
+      "start_ms": 16464,
+      "end_ms": 16782,
+      "start_s": 16.464,
+      "end_s": 16.782
+    },
+    {
+      "word": "the",
+      "start_ms": 16793,
+      "end_ms": 16858,
+      "start_s": 16.793,
+      "end_s": 16.858
+    },
+    {
+      "word": "thick",
+      "start_ms": 16870,
+      "end_ms": 17133,
+      "start_s": 16.87,
+      "end_s": 17.133
+    },
+    {
+      "word": "outer",
+      "start_ms": 17155,
+      "end_ms": 17374,
+      "start_s": 17.155,
+      "end_s": 17.374
+    },
+    {
+      "word": "pane",
+      "start_ms": 17385,
+      "end_ms": 17637,
+      "start_s": 17.385,
+      "end_s": 17.637
+    },
+    {
+      "word": "to",
+      "start_ms": 17648,
+      "end_ms": 17702,
+      "start_s": 17.648,
+      "end_s": 17.702
+    },
+    {
+      "word": "take",
+      "start_ms": 17714,
+      "end_ms": 17922,
+      "start_s": 17.714,
+      "end_s": 17.922
+    },
+    {
+      "word": "the",
+      "start_ms": 17933,
+      "end_ms": 17998,
+      "start_s": 17.933,
+      "end_s": 17.998
+    },
+    {
+      "word": "load",
+      "start_ms": 18010,
+      "end_ms": 18349,
+      "start_s": 18.01,
+      "end_s": 18.349
+    },
+    {
+      "word": "If",
+      "start_ms": 18668,
+      "end_ms": 18832,
+      "start_s": 18.668,
+      "end_s": 18.832
+    },
+    {
+      "word": "that",
+      "start_ms": 18843,
+      "end_ms": 19007,
+      "start_s": 18.843,
+      "end_s": 19.007
+    },
+    {
+      "word": "outer",
+      "start_ms": 19019,
+      "end_ms": 19238,
+      "start_s": 19.019,
+      "end_s": 19.238
+    },
+    {
+      "word": "pane",
+      "start_ms": 19249,
+      "end_ms": 19501,
+      "start_s": 19.249,
+      "end_s": 19.501
+    },
+    {
+      "word": "ever",
+      "start_ms": 19512,
+      "end_ms": 19654,
+      "start_s": 19.512,
+      "end_s": 19.654
+    },
+    {
+      "word": "cracks",
+      "start_ms": 19666,
+      "end_ms": 19940,
+      "start_s": 19.666,
+      "end_s": 19.94
+    },
+    {
+      "word": "mid-flight",
+      "start_ms": 19951,
+      "end_ms": 20444,
+      "start_s": 19.951,
+      "end_s": 20.444
+    },
+    {
+      "word": "the",
+      "start_ms": 20740,
+      "end_ms": 20827,
+      "start_s": 20.74,
+      "end_s": 20.827
+    },
+    {
+      "word": "unstressed",
+      "start_ms": 20839,
+      "end_ms": 21255,
+      "start_s": 20.839,
+      "end_s": 21.255
+    },
+    {
+      "word": "middle",
+      "start_ms": 21267,
+      "end_ms": 21486,
+      "start_s": 21.267,
+      "end_s": 21.486
+    },
+    {
+      "word": "pane",
+      "start_ms": 21497,
+      "end_ms": 21749,
+      "start_s": 21.497,
+      "end_s": 21.749
+    },
+    {
+      "word": "becomes",
+      "start_ms": 21760,
+      "end_ms": 22067,
+      "start_s": 21.76,
+      "end_s": 22.067
+    },
+    {
+      "word": "a",
+      "start_ms": 22078,
+      "end_ms": 22121,
+      "start_s": 22.078,
+      "end_s": 22.121
+    },
+    {
+      "word": "lifesaving",
+      "start_ms": 22133,
+      "end_ms": 22681,
+      "start_s": 22.133,
+      "end_s": 22.681
+    },
+    {
+      "word": "backup",
+      "start_ms": 22692,
+      "end_ms": 23130,
+      "start_s": 22.692,
+      "end_s": 23.13
+    },
+    {
+      "word": "It",
+      "start_ms": 23449,
+      "end_ms": 23624,
+      "start_s": 23.449,
+      "end_s": 23.624
+    },
+    {
+      "word": "also",
+      "start_ms": 23635,
+      "end_ms": 23865,
+      "start_s": 23.635,
+      "end_s": 23.865
+    },
+    {
+      "word": "vents",
+      "start_ms": 23876,
+      "end_ms": 24084,
+      "start_s": 23.876,
+      "end_s": 24.084
+    },
+    {
+      "word": "moisture",
+      "start_ms": 24096,
+      "end_ms": 24523,
+      "start_s": 24.096,
+      "end_s": 24.523
+    },
+    {
+      "word": "stopping",
+      "start_ms": 24808,
+      "end_ms": 25126,
+      "start_s": 24.808,
+      "end_s": 25.126
+    },
+    {
+      "word": "fog",
+      "start_ms": 25137,
+      "end_ms": 25487,
+      "start_s": 25.137,
+      "end_s": 25.487
+    },
+    {
+      "word": "and",
+      "start_ms": 25499,
+      "end_ms": 25575,
+      "start_s": 25.499,
+      "end_s": 25.575
+    },
+    {
+      "word": "frost",
+      "start_ms": 25587,
+      "end_ms": 26080,
+      "start_s": 25.587,
+      "end_s": 26.08
+    },
+    {
+      "word": "That",
+      "start_ms": 26398,
+      "end_ms": 26606,
+      "start_s": 26.398,
+      "end_s": 26.606
+    },
+    {
+      "word": "tiny",
+      "start_ms": 26618,
+      "end_ms": 26914,
+      "start_s": 26.618,
+      "end_s": 26.914
+    },
+    {
+      "word": "hole",
+      "start_ms": 26925,
+      "end_ms": 27221,
+      "start_s": 26.925,
+      "end_s": 27.221
+    },
+    {
+      "word": "is",
+      "start_ms": 27232,
+      "end_ms": 27352,
+      "start_s": 27.232,
+      "end_s": 27.352
+    },
+    {
+      "word": "literally",
+      "start_ms": 27363,
+      "end_ms": 27746,
+      "start_s": 27.363,
+      "end_s": 27.746
+    },
+    {
+      "word": "holding",
+      "start_ms": 27758,
+      "end_ms": 28119,
+      "start_s": 27.758,
+      "end_s": 28.119
+    },
+    {
+      "word": "back",
+      "start_ms": 28131,
+      "end_ms": 28350,
+      "start_s": 28.131,
+      "end_s": 28.35
+    },
+    {
+      "word": "the",
+      "start_ms": 28361,
+      "end_ms": 28426,
+      "start_s": 28.361,
+      "end_s": 28.426
+    },
+    {
+      "word": "sky",
+      "start_ms": 28438,
+      "end_ms": 28799,
+      "start_s": 28.438,
+      "end_s": 28.799
+    }
+  ]
+}

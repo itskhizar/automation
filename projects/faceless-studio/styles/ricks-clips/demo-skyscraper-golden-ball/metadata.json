@@ -1,0 +1,90 @@
+{
+  "episode_id": "ricks-clips-demo-01-skyscraper-golden-ball",
+  "style": "Style #1 — @RicksClips3000 3D Stickman Worlds (Google Flow Nano Banana 3 + Veo 3.1 Fast + edge-tts + Procedural Foley SFX + FFmpeg ASS Captions)",
+  "reference_benchmark": "https://www.youtube.com/shorts/7xS87iActkU",
+  "target_market": "usa",
+  "publishing_mode": "manual_native_upload_only",
+  "video_specs": {
+    "file": "Why_Skyscrapers_Hide_A_660_Ton_Golden_Ball_1080p.mp4",
+    "thumbnail": "thumbnail_9x16.jpg",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "fps": 30,
+    "duration_seconds": 30.3,
+    "loudness_lufs": -14.0,
+    "voice": "en-US-AndrewNeural (+18% rate)"
+  },
+  "keyword_strategy": {
+    "primary_keyword": "why skyscrapers have a giant ball inside",
+    "secondary_keywords": [
+      "why do skyscrapers sway",
+      "taipei 101 tuned mass damper",
+      "660 ton golden ball skyscraper",
+      "how skyscrapers survive typhoons and earthquakes"
+    ],
+    "autocomplete_verified_us": true,
+    "spoken_in_first_3_seconds": true
+  },
+  "youtube_shorts": {
+    "title": "Why Skyscrapers Hide A 660-Ton Golden Ball 🏙️",
+    "title_char_count": 45,
+    "description": "Why do supertall skyscrapers hide a massive 660-ton golden steel ball near the top floor? Known as a tuned mass damper (famous inside Taipei 101), this giant pendulum swings opposite the wind to cut terrifying skyscraper sway by up to 40% during typhoons and earthquakes!\n\nSubscribe for daily 3D engineering secrets & bizarre real-world physics!\n\n#skyscraper #engineering #sciencefacts #3danimation #shorts",
+    "tags": [
+      "why skyscrapers have a giant ball inside",
+      "why do skyscrapers sway",
+      "660 ton golden ball skyscraper",
+      "taipei 101 tuned mass damper",
+      "how tuned mass damper works",
+      "skyscraper pendulum explained",
+      "why skyscrapers dont fall in wind",
+      "taipei 101 giant ball",
+      "engineering secrets 3d",
+      "how things work 3d",
+      "physics facts shorts",
+      "civil engineering explained",
+      "science facts shorts",
+      "3d stickman animation",
+      "ricks clips style"
+    ],
+    "tags_csv_for_studio": "why skyscrapers have a giant ball inside, why do skyscrapers sway, 660 ton golden ball skyscraper, taipei 101 tuned mass damper, how tuned mass damper works, skyscraper pendulum explained, why skyscrapers dont fall in wind, taipei 101 giant ball, engineering secrets 3d, how things work 3d, physics facts shorts, civil engineering explained, science facts shorts, 3d stickman animation, ricks clips style",
+    "tags_total_chars": 420,
+    "category_id": "28",
+    "category_name": "Science & Technology",
+    "language": "English (United States)",
+    "made_for_kids": false,
+    "pinned_comment": "Wait — would you actually sit on the 88th floor sipping coffee next to a swinging 660-ton steel ball during a typhoon?! 😳🏙️ What wild engineering secret should we animate next?",
+    "best_usa_upload_window": {
+      "usa_est": "4:30 PM – 6:30 PM EST (Fri–Sat strongest)",
+      "usa_pt": "1:30 PM – 3:30 PM PT",
+      "pkt_equivalent": "2:30 AM – 4:30 AM PKT"
+    }
+  },
+  "tiktok": {
+    "caption": "Why skyscrapers hide a massive 660-ton golden ball inside the top floors 🏙️🤯 Wait until the 140 mph typhoon hits! #skyscraper #engineering #physics #3danimation #howthingswork",
+    "hashtags": [
+      "#skyscraper",
+      "#engineering",
+      "#physics",
+      "#3danimation",
+      "#howthingswork"
+    ],
+    "best_usa_upload_window": "6:00 PM – 11:00 PM EST (US account) | 6:00 PM – 11:00 PM PKT (PK account)"
+  },
+  "facebook_reels": {
+    "caption": "Why supertall skyscrapers hide a 660-ton golden pendulum near the roof — explained in 30 seconds.\n\nWhen a 140 mph typhoon hits, the giant sphere swings in reverse to cancel wind sway by 40% so people inside barely feel a ripple.\n\nWould you trust a 660-ton hanging ball over your head during a hurricane?\n\n#EngineeringExplained #SkyscraperFacts #HowThingsWork",
+    "hashtags": [
+      "#EngineeringExplained",
+      "#SkyscraperFacts",
+      "#HowThingsWork"
+    ],
+    "best_usa_upload_window": "8:00 AM – 12:00 PM EST (6:00 PM – 10:00 PM PKT — hits USA morning + South Asia evening simultaneously!)"
+  },
+  "aeo_geo_summary": {
+    "direct_answer": "Supertall skyscrapers like Taipei 101 hide a 660-metric-ton (728-short-ton) golden-painted steel sphere—called a tuned mass damper—suspended near the top floors on heavy steel cables and hydraulic pistons. When typhoon winds or earthquakes push the building in one direction, inertia causes the pendulum to swing in the opposite direction, absorbing kinetic energy and reducing peak sway by roughly 30–40%.",
+    "key_facts": [
+      "Taipei 101's famous golden tuned mass damper weighs 660 metric tons (728 US tons) and measures 5.5 meters (18 feet) in diameter.",
+      "Suspended between the 87th and 92nd floors, its hydraulic dampers convert violent building sway into harmless heat.",
+      "During 2015's Super Typhoon Soudelor, the damper swung a record 100 centimeters (39 inches) while keeping the tower safe."
+    ]
+  }
+}

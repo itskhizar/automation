@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Why Every Airplane Window Has A Tiny Hole</title>
+    <link rel="icon" href="data:," />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./assets/vendor/three.module.js"
+        }
+      }
+    </script>
+    <style>
+      :root {
+        --ink: #ffffff;
+        --font-ui: "Segoe UI", "Arial", system-ui, -apple-system, sans-serif;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #eaf0f6;
+        font-family: var(--font-ui);
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+      #stage {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        display: block;
+      }
+
+      /* Top-safe technical callout pill (leaves center 3D hero 100% unobstructed!) */
+      #hud-layer {
+        position: absolute;
+        top: 215px;
+        left: 90px;
+        width: 900px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+        pointer-events: none;
+        z-index: 10;
+      }
+      .pill {
+        opacity: 0;
+        transform: translateY(14px) scale(0.96);
+        padding: 16px 32px;
+        border-radius: 999px;
+        font-size: 32px;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: #ffffff;
+        background: rgba(15, 23, 42, 0.84);
+        border: 2.5px solid rgba(255, 255, 255, 0.25);
+        box-shadow: 0 12px 32px rgba(15, 23, 42, 0.32);
+        text-align: center;
+        white-space: nowrap;
+      }
+      .pill.red {
+        background: rgba(220, 38, 38, 0.92);
+        border-color: rgba(254, 202, 202, 0.65);
+      }
+      .pill.emerald {
+        background: rgba(5, 150, 105, 0.92);
+        border-color: rgba(167, 243, 208, 0.7);
+      }
+      .pill.cyan {
+        background: rgba(2, 132, 199, 0.9);
+        border-color: rgba(186, 230, 253, 0.7);
+      }
+      .pill.amber {
+        background: rgba(217, 119, 6, 0.92);
+        border-color: rgba(253, 230, 138, 0.75);
+      }
+      #telemetry-row {
+        display: flex;
+        gap: 16px;
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      .stat-card {
+        padding: 14px 24px;
+        border-radius: 20px;
+        background: rgba(15, 23, 42, 0.86);
+        border: 2px solid rgba(148, 163, 184, 0.35);
+        color: #f8fafc;
+        text-align: center;
+        min-width: 280px;
+      }
+      .stat-label {
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: #94a3b8;
+        text-transform: uppercase;
+      }
+      .stat-val {
+        font-size: 36px;
+        font-weight: 900;
+        margin-top: 4px;
+      }
+      .stat-val.cold {
+        color: #38bdf8;
+      }
+      .stat-val.warm {
+        color: #34d399;
+      }
+
+      /* 3-Pane exploded legend pills (Shot 2) */
+      #pane-legend {
+        display: flex;
+        gap: 14px;
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      .pane-tag {
+        padding: 10px 22px;
+        border-radius: 14px;
+        font-size: 25px;
+        font-weight: 800;
+        color: #ffffff;
+        background: rgba(15, 23, 42, 0.82);
+        border: 2px solid rgba(147, 197, 253, 0.55);
+      }
+      .pane-tag.mid {
+        background: rgba(2, 132, 199, 0.92);
+        border-color: #bae6fd;
+      }
+
+      /* Exact Zack D. Films clean bold white captions (74% down — matches l6wc3_g3phc!) */
+      #caption-host {
+        position: absolute;
+        top: 1410px;
+        left: 100px;
+        width: 880px;
+        height: 150px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        pointer-events: none;
+        z-index: 20;
+      }
+      #caption-text {
+        color: #ffffff;
+        font-size: 58px;
+        font-weight: 900;
+        line-height: 1.15;
+        letter-spacing: -0.01em;
+        -webkit-text-stroke: 4px rgba(10, 15, 26, 0.95);
+        paint-order: stroke fill;
+        text-shadow:
+          0 6px 16px rgba(0, 0, 0, 0.78),
+          0 2px 5px rgba(0, 0, 0, 0.95);
+        transform-origin: center center;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="30"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <canvas
+        id="stage"
+        class="clip"
+        width="1080"
+        height="1920"
+        data-start="0"
+        data-duration="30"
+        data-track-index="1"
+        data-track-kind="graphics"
+      ></canvas>
+
+      <div
+        id="hud-layer"
+        class="clip"
+        data-start="0"
+        data-duration="30"
+        data-track-index="2"
+        data-track-kind="graphics"
+        data-layout-allow-overlap="true"
+      >
+        <div id="badge-main" class="pill">BREATHER HOLE · 1.5mm</div>
+        <div id="pane-legend">
+          <div class="pane-tag">1. OUTER</div>
+          <div class="pane-tag mid">2. MIDDLE (HOLE)</div>
+          <div class="pane-tag">3. INNER</div>
+        </div>
+        <div id="telemetry-row">
+          <div class="stat-card">
+            <div class="stat-label">Outside · 36,000 FT</div>
+            <div class="stat-val cold">3.3 PSI · -55°C</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Pressurized Cabin</div>
+            <div class="stat-val warm">11.8 PSI · +22°C</div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        id="caption-host"
+        class="clip"
+        data-start="0"
+        data-duration="30"
+        data-track-index="3"
+        data-track-kind="captions"
+        data-layout-allow-overlap="true"
+      >
+        <div id="caption-text"></div>
+      </div>
+
+      <audio
+        id="master-audio"
+        class="clip"
+        data-start="0"
+        data-duration="30"
+        data-track-index="0"
+        src="assets/audio/master_mix.mp3"
+      ></audio>
+    </div>
+
+    <script type="module">
+      import { createAirplaneWindowExperience } from "./assets/scene3d.js";
+
+      const clamp01 = (v) => Math.max(0, Math.min(1, v));
+      const smooth = (a, b, x) => {
+        const t = clamp01((x - a) / Math.max(b - a, 1e-6));
+        return t * t * (3 - 2 * t);
+      };
+
+      // Exact phrase cues locked to edge-tts voiceover_words.json milliseconds!
+      const CAPTIONS = [
+        [0.08, 0.90, "Next time you sit"],
+        [0.90, 1.92, "by an airplane window,"],
+        [2.10, 2.86, "look near the bottom—"],
+        [3.06, 4.15, "you'll spot a tiny hole."],
+        [4.38, 5.40, "It's not a defect."],
+        [5.62, 6.88, "Airplane windows actually"],
+        [6.88, 8.10, "use three acrylic panes."],
+        [8.34, 9.72, "At 36,000 feet,"],
+        [9.98, 11.15, "outside air is freezing"],
+        [11.15, 12.18, "and dangerously thin,"],
+        [12.40, 14.04, "while your cabin stays pressurized."],
+        [14.26, 15.42, "That tiny breather hole"],
+        [15.42, 16.30, "balances pressure,"],
+        [16.44, 17.64, "forcing the thick outer pane"],
+        [17.64, 18.42, "to take the load."],
+        [18.64, 19.65, "If that outer pane ever"],
+        [19.65, 20.52, "CRACKS mid-flight,"],
+        [20.72, 21.75, "the unstressed middle pane"],
+        [21.75, 23.22, "becomes a lifesaving backup."],
+        [23.42, 24.58, "It also vents moisture,"],
+        [24.78, 26.15, "stopping fog and frost."],
+        [26.38, 27.36, "That tiny hole is"],
+        [27.36, 28.95, "literally holding back the sky."],
+      ];
+
+      const canvas = document.getElementById("stage");
+      const badgeMain = document.getElementById("badge-main");
+      const paneLegend = document.getElementById("pane-legend");
+      const telemetryRow = document.getElementById("telemetry-row");
+      const captionEl = document.getElementById("caption-text");
+
+      const urlParams = new URLSearchParams(window.location.search);
+      const glScale = Math.max(0.25, Math.min(1.0, Number(urlParams.get("glScale") || "1") || 1));
+      const glW = Math.round(1080 * glScale);
+      const glH = Math.round(1920 * glScale);
+      canvas.width = glW;
+      canvas.height = glH;
+      const experience = createAirplaneWindowExperience(canvas, glW, glH);
+
+      function showPill(el, opacity, text, variantClass) {
+        el.style.opacity = opacity.toFixed(3);
+        const dy = (1 - opacity) * 14;
+        const sc = 0.94 + 0.06 * opacity;
+        el.style.transform = `translateY(${dy.toFixed(1)}px) scale(${sc.toFixed(3)})`;
+        if (text) el.textContent = text;
+        el.className = variantClass ? `pill ${variantClass}` : "pill";
+      }
+
+      function updateOverlays(t) {
+        // 1. Contextual clean technical callouts (strictly top-safe, zero clutter)
+        let bOp = 0;
+        let bTxt = "";
+        let bCls = "";
+        if (t >= 3.10 && t < 4.28) {
+          bOp = smooth(3.10, 3.35, t) * (1 - smooth(4.05, 4.28, t));
+          bTxt = "BREATHER HOLE · 1.5mm";
+          bCls = "red";
+        } else if (t >= 5.65 && t < 8.22) {
+          bOp = smooth(5.65, 5.95, t) * (1 - smooth(8.00, 8.22, t));
+          bTxt = "3-PANE ACRYLIC CUTAWAY";
+          bCls = "cyan";
+        } else if (t >= 8.40 && t < 14.08) {
+          bOp = smooth(8.40, 8.70, t) * (1 - smooth(13.80, 14.08, t));
+          bTxt = "CRUISE ALTITUDE · 36,000 FT";
+          bCls = "";
+        } else if (t >= 15.40 && t < 18.50) {
+          bOp = smooth(15.40, 15.75, t) * (1 - smooth(18.25, 18.50, t));
+          bTxt = "OUTER PANE TAKES THE LOAD";
+          bCls = "amber";
+        } else if (t >= 19.65 && t < 21.35) {
+          bOp = smooth(19.65, 19.80, t) * (1 - smooth(21.15, 21.35, t));
+          bTxt = "OUTER PANE FRACTURED!";
+          bCls = "red";
+        } else if (t >= 21.35 && t < 23.30) {
+          bOp = smooth(21.35, 21.65, t) * (1 - smooth(23.05, 23.30, t));
+          bTxt = "MIDDLE PANE BACKUP: HOLDING";
+          bCls = "emerald";
+        } else if (t >= 23.70 && t < 26.18) {
+          bOp = smooth(23.70, 24.00, t) * (1 - smooth(25.92, 26.18, t));
+          bTxt = "MOISTURE VENTED · ANTI-FOG";
+          bCls = "cyan";
+        }
+        showPill(badgeMain, bOp, bTxt, bCls);
+
+        // Exploded 3-pane legend (Shot 2)
+        const legOp =
+          t >= 6.75 && t < 8.22
+            ? smooth(6.75, 7.05, t) * (1 - smooth(8.00, 8.22, t))
+            : 0;
+        paneLegend.style.opacity = legOp.toFixed(3);
+        paneLegend.style.transform = `translateY(${((1 - legOp) * 12).toFixed(1)}px)`;
+
+        // Pressure telemetry cards (Shot 3)
+        const telOp =
+          t >= 9.75 && t < 14.08
+            ? smooth(9.75, 10.10, t) * (1 - smooth(13.80, 14.08, t))
+            : 0;
+        telemetryRow.style.opacity = telOp.toFixed(3);
+        telemetryRow.style.transform = `translateY(${((1 - telOp) * 12).toFixed(1)}px)`;
+
+        // 2. Clean Zack D. Films synced bold white captions
+        let activeCap = "";
+        let pop = 1.0;
+        for (let i = 0; i < CAPTIONS.length; i++) {
+          const [s, e, txt] = CAPTIONS[i];
+          if (t >= s && t < e) {
+            activeCap = txt;
+            const age = t - s;
+            pop = age < 0.09 ? 0.92 + 0.08 * (age / 0.09) : 1.0;
+            break;
+          }
+        }
+        captionEl.textContent = activeCap;
+        captionEl.style.transform = `scale(${pop.toFixed(3)})`;
+      }
+
+      function renderAll(t) {
+        experience.renderAt(t);
+        updateOverlays(t);
+      }
+
+      // ---- ULTRA-FAST NATIVE 1080x1920 CANVAS COMPOSITOR (skips slow Chromium CDP screenshot stall!) ----
+      const compCanvas = document.createElement("canvas");
+      compCanvas.width = 1080;
+      compCanvas.height = 1920;
+      const ctx = compCanvas.getContext("2d");
+
+      function drawRoundRect(c, x, y, w, h, r) {
+        const rad = Math.min(r, w / 2, h / 2);
+        c.beginPath();
+        c.moveTo(x + rad, y);
+        c.arcTo(x + w, y, x + w, y + h, rad);
+        c.arcTo(x + w, y + h, x, y + h, rad);
+        c.arcTo(x, y + h, x, y, rad);
+        c.arcTo(x, y, x + w, y, rad);
+        c.closePath();
+      }
+
+      function wrapLines(c, text, maxWidth) {
+        const words = text.split(" ");
+        const lines = [];
+        let line = "";
+        for (const w of words) {
+          const test = line ? `${line} ${w}` : w;
+          if (c.measureText(test).width > maxWidth && line) {
+            lines.push(line);
+            line = w;
+          } else {
+            line = test;
+          }
+        }
+        if (line) lines.push(line);
+        return lines;
+      }
+
+      const PILL_STYLES = {
+        "": { bg: "rgba(15, 23, 42, 0.86)", border: "rgba(255, 255, 255, 0.28)" },
+        red: { bg: "rgba(220, 38, 38, 0.93)", border: "rgba(254, 202, 202, 0.72)" },
+        emerald: { bg: "rgba(5, 150, 105, 0.93)", border: "rgba(167, 243, 208, 0.75)" },
+        cyan: { bg: "rgba(2, 132, 199, 0.92)", border: "rgba(186, 230, 253, 0.75)" },
+        amber: { bg: "rgba(217, 119, 6, 0.93)", border: "rgba(253, 230, 138, 0.78)" },
+      };
+
+      function compositeFrameAt(t) {
+        experience.renderAt(t);
+
+        ctx.save();
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = "high";
+        ctx.drawImage(canvas, 0, 0, 1080, 1920);
+
+        // 1. Top Technical Callout Pill
+        let bOp = 0, bTxt = "", bCls = "";
+        if (t >= 3.10 && t < 4.28) {
+          bOp = smooth(3.10, 3.35, t) * (1 - smooth(4.05, 4.28, t));
+          bTxt = "BREATHER HOLE · 1.5MM";
+          bCls = "red";
+        } else if (t >= 5.65 && t < 8.22) {
+          bOp = smooth(5.65, 5.95, t) * (1 - smooth(8.00, 8.22, t));
+          bTxt = "3-PANE ACRYLIC CUTAWAY";
+          bCls = "cyan";
+        } else if (t >= 8.40 && t < 14.08) {
+          bOp = smooth(8.40, 8.70, t) * (1 - smooth(13.80, 14.08, t));
+          bTxt = "CRUISE ALTITUDE · 36,000 FT";
+          bCls = "";
+        } else if (t >= 15.40 && t < 18.50) {
+          bOp = smooth(15.40, 15.75, t) * (1 - smooth(18.25, 18.50, t));
+          bTxt = "OUTER PANE TAKES THE LOAD";
+          bCls = "amber";
+        } else if (t >= 19.65 && t < 21.35) {
+          bOp = smooth(19.65, 19.80, t) * (1 - smooth(21.15, 21.35, t));
+          bTxt = "OUTER PANE FRACTURED!";
+          bCls = "red";
+        } else if (t >= 21.35 && t < 23.30) {
+          bOp = smooth(21.35, 21.65, t) * (1 - smooth(23.05, 23.30, t));
+          bTxt = "MIDDLE PANE BACKUP: HOLDING";
+          bCls = "emerald";
+        } else if (t >= 23.70 && t < 26.18) {
+          bOp = smooth(23.70, 24.00, t) * (1 - smooth(25.92, 26.18, t));
+          bTxt = "MOISTURE VENTED · ANTI-FOG";
+          bCls = "cyan";
+        }
+
+        const pillY = 215;
+        let nextY = pillY + 90;
+        if (bOp > 0.01) {
+          const st = PILL_STYLES[bCls] || PILL_STYLES[""];
+          const dy = (1 - bOp) * 14;
+          const sc = 0.94 + 0.06 * bOp;
+          ctx.save();
+          ctx.globalAlpha = bOp;
+          ctx.font = '800 32px "Segoe UI", Arial, sans-serif';
+          const tw = ctx.measureText(bTxt).width;
+          const pw = tw + 68;
+          const ph = 72;
+          ctx.translate(540, pillY + ph / 2 + dy);
+          ctx.scale(sc, sc);
+          ctx.shadowColor = "rgba(15, 23, 42, 0.38)";
+          ctx.shadowBlur = 24;
+          ctx.shadowOffsetY = 10;
+          drawRoundRect(ctx, -pw / 2, -ph / 2, pw, ph, 999);
+          ctx.fillStyle = st.bg;
+          ctx.fill();
+          ctx.shadowBlur = 0;
+          ctx.shadowOffsetY = 0;
+          ctx.lineWidth = 2.5;
+          ctx.strokeStyle = st.border;
+          ctx.stroke();
+          ctx.fillStyle = "#ffffff";
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText(bTxt, 0, 2);
+          ctx.restore();
+        }
+
+        // 2. Exploded 3-Pane Legend (Shot 2)
+        const legOp =
+          t >= 6.75 && t < 8.22
+            ? smooth(6.75, 7.05, t) * (1 - smooth(8.00, 8.22, t))
+            : 0;
+        if (legOp > 0.01) {
+          const tags = [
+            { txt: "1. OUTER", mid: false },
+            { txt: "2. MIDDLE (HOLE)", mid: true },
+            { txt: "3. INNER", mid: false },
+          ];
+          ctx.save();
+          ctx.globalAlpha = legOp;
+          ctx.font = '800 25px "Segoe UI", Arial, sans-serif';
+          const gap = 14;
+          const widths = tags.map((tg) => ctx.measureText(tg.txt).width + 44);
+          const totalW = widths.reduce((a, b) => a + b, 0) + gap * 2;
+          let x = 540 - totalW / 2;
+          const y = nextY + (1 - legOp) * 12;
+          const h = 54;
+          for (let i = 0; i < tags.length; i++) {
+            const w = widths[i];
+            drawRoundRect(ctx, x, y, w, h, 14);
+            ctx.fillStyle = tags[i].mid ? "rgba(2, 132, 199, 0.93)" : "rgba(15, 23, 42, 0.84)";
+            ctx.fill();
+            ctx.lineWidth = 2;
+            ctx.strokeStyle = tags[i].mid ? "#bae6fd" : "rgba(147, 197, 253, 0.55)";
+            ctx.stroke();
+            ctx.fillStyle = "#ffffff";
+            ctx.textAlign = "center";
+            ctx.textBaseline = "middle";
+            ctx.fillText(tags[i].txt, x + w / 2, y + h / 2 + 1);
+            x += w + gap;
+          }
+          ctx.restore();
+        }
+
+        // 3. Pressure Telemetry Cards (Shot 3)
+        const telOp =
+          t >= 9.75 && t < 14.08
+            ? smooth(9.75, 10.10, t) * (1 - smooth(13.80, 14.08, t))
+            : 0;
+        if (telOp > 0.01) {
+          const cards = [
+            { label: "OUTSIDE · 36,000 FT", val: "3.3 PSI · -55°C", color: "#38bdf8" },
+            { label: "PRESSURIZED CABIN", val: "11.8 PSI · +22°C", color: "#34d399" },
+          ];
+          ctx.save();
+          ctx.globalAlpha = telOp;
+          const cw = 322, ch = 104, gap = 18;
+          const startX = 540 - (cw * 2 + gap) / 2;
+          const y = nextY + 6 + (1 - telOp) * 12;
+          for (let i = 0; i < 2; i++) {
+            const cx = startX + i * (cw + gap);
+            drawRoundRect(ctx, cx, y, cw, ch, 20);
+            ctx.fillStyle = "rgba(15, 23, 42, 0.88)";
+            ctx.fill();
+            ctx.lineWidth = 2;
+            ctx.strokeStyle = "rgba(148, 163, 184, 0.40)";
+            ctx.stroke();
+            ctx.textAlign = "center";
+            ctx.textBaseline = "middle";
+            ctx.font = '700 20px "Segoe UI", Arial, sans-serif';
+            ctx.fillStyle = "#94a3b8";
+            ctx.fillText(cards[i].label, cx + cw / 2, y + 32);
+            ctx.font = '900 34px "Segoe UI", Arial, sans-serif';
+            ctx.fillStyle = cards[i].color;
+            ctx.fillText(cards[i].val, cx + cw / 2, y + 72);
+          }
+          ctx.restore();
+        }
+
+        // 4. Exact Zack D. Films Bold White Outlined Captions (74% down)
+        let activeCap = "";
+        let pop = 1.0;
+        for (let i = 0; i < CAPTIONS.length; i++) {
+          const [s, e, txt] = CAPTIONS[i];
+          if (t >= s && t < e) {
+            activeCap = txt;
+            const age = t - s;
+            pop = age < 0.09 ? 0.92 + 0.08 * (age / 0.09) : 1.0;
+            break;
+          }
+        }
+        if (activeCap) {
+          ctx.save();
+          ctx.font = '900 58px "Segoe UI", Arial, sans-serif';
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.lineJoin = "round";
+          ctx.miterLimit = 2;
+          const lines = wrapLines(ctx, activeCap, 880);
+          const lineH = 68;
+          const centerY = 1485;
+          ctx.translate(540, centerY);
+          ctx.scale(pop, pop);
+          const startY = -((lines.length - 1) * lineH) / 2;
+          for (let i = 0; i < lines.length; i++) {
+            const ly = startY + i * lineH;
+            ctx.shadowColor = "rgba(0, 0, 0, 0.85)";
+            ctx.shadowBlur = 16;
+            ctx.shadowOffsetY = 6;
+            ctx.lineWidth = 11;
+            ctx.strokeStyle = "rgba(10, 15, 26, 0.96)";
+            ctx.strokeText(lines[i], 0, ly);
+            ctx.shadowBlur = 0;
+            ctx.shadowOffsetY = 0;
+            ctx.fillStyle = "#ffffff";
+            ctx.fillText(lines[i], 0, ly);
+          }
+          ctx.restore();
+        }
+
+        ctx.restore();
+        return compCanvas.toDataURL("image/jpeg", 0.93).slice(23);
+      }
+
+      window.__captureFrame = (t) => compositeFrameAt(t);
+
+      // Register deterministic timeline + hf-seek protocol (zero poll delay, 0 lint errors!)
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = {
+        _t: 0,
+        seek(t) {
+          this._t = t;
+          renderAll(t);
+          return this;
+        },
+        time(t) {
+          if (typeof t === "number") return this.seek(t);
+          return this._t;
+        },
+        pause() { return this; },
+        duration() { return 30; },
+        totalDuration() { return 30; },
+        progress(p) {
+          if (typeof p === "number") return this.seek(p * 30);
+          return this._t / 30;
+        },
+      };
+
+      window.addEventListener("hf-seek", (e) => {
+        renderAll(e.detail.time);
+      });
+
+      // Render Frame 0 cleanly on boot (poster frame, never black!)
+      renderAll(0);
+    </script>
+  </body>
+</html>

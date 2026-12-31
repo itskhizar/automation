@@ -1,0 +1,80 @@
+[Script Info]
+Title: Why Every Ship Bottom Is Painted Red
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Ricks,Arial Black,76,&H00FFFFFF,&H00FFFFFF,&H000A0F1A,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,2,70,70,415,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.51,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}He painted
+Dialogue: 0,0:00:00.52,0:00:00.86,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}the bottom
+Dialogue: 0,0:00:00.87,0:00:01.02,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}of a
+Dialogue: 0,0:00:01.01,0:00:01.43,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}brand-new
+Dialogue: 0,0:00:01.44,0:00:02.01,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}white cargo
+Dialogue: 0,0:00:02.02,0:00:02.51,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}ship bright
+Dialogue: 0,0:00:02.52,0:00:02.99,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}{\c&H003838FF&}blood{\c&H00FFFFFF&} {\c&H003838FF&}red{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.28,0:00:03.66,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}His rich
+Dialogue: 0,0:00:03.67,0:00:03.98,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}captain
+Dialogue: 0,0:00:03.99,0:00:04.29,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}laughed
+Dialogue: 0,0:00:04.53,0:00:04.77,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}and left
+Dialogue: 0,0:00:04.78,0:00:05.12,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}his own
+Dialogue: 0,0:00:05.13,0:00:05.58,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}ship's hull
+Dialogue: 0,0:00:05.59,0:00:05.92,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}gleaming
+Dialogue: 0,0:00:05.93,0:00:06.31,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}spotless
+Dialogue: 0,0:00:06.32,0:00:06.63,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}white
+Dialogue: 0,0:00:06.92,0:00:07.19,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}Out at
+Dialogue: 0,0:00:07.20,0:00:07.82,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}sea both
+Dialogue: 0,0:00:07.83,0:00:08.22,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}ships looked
+Dialogue: 0,0:00:08.23,0:00:08.56,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}fine from
+Dialogue: 0,0:00:08.57,0:00:08.92,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}above
+Dialogue: 0,0:00:09.22,0:00:09.52,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}Until
+Dialogue: 0,0:00:09.53,0:00:09.91,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}thousands
+Dialogue: 0,0:00:09.92,0:00:10.35,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}of crusty
+Dialogue: 0,0:00:10.36,0:00:10.84,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}{\c&H0032D2FF&}barnacles{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.85,0:00:11.31,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}and slimy
+Dialogue: 0,0:00:11.32,0:00:11.96,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}{\c&H0032D2FF&}algae{\c&H00FFFFFF&} swarmed
+Dialogue: 0,0:00:11.97,0:00:12.43,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}the captain's
+Dialogue: 0,0:00:12.44,0:00:12.84,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}spotless
+Dialogue: 0,0:00:12.85,0:00:13.26,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}white hull
+Dialogue: 0,0:00:13.50,0:00:13.82,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}dragging
+Dialogue: 0,0:00:13.83,0:00:13.99,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}it to
+Dialogue: 0,0:00:14.00,0:00:14.41,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}a {\c&H0032D2FF&}crawl{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.71,0:00:15.24,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}Meanwhile
+Dialogue: 0,0:00:15.39,0:00:15.62,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}the {\c&H003838FF&}red{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.63,0:00:16.02,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}paint wasn't
+Dialogue: 0,0:00:16.03,0:00:16.52,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}for style
+Dialogue: 0,0:00:16.82,0:00:17.10,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}It was
+Dialogue: 0,0:00:17.11,0:00:17.45,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}loaded with
+Dialogue: 0,0:00:17.46,0:00:18.16,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}{\c&H003838FF&}toxic{\c&H00FFFFFF&} {\c&H0032D2FF&}copper{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.18,0:00:18.66,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}{\c&H0032D2FF&}oxide{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.91,0:00:19.22,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}forming an
+Dialogue: 0,0:00:19.23,0:00:19.68,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}invisible
+Dialogue: 0,0:00:19.69,0:00:20.11,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}underwater
+Dialogue: 0,0:00:20.12,0:00:20.42,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}{\c&H0032D2FF&}shield{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.43,0:00:20.86,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}that repelled
+Dialogue: 0,0:00:20.87,0:00:21.37,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}{\c&H0032D2FF&}barnacles{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.38,0:00:21.78,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}and saved
+Dialogue: 0,0:00:21.79,0:00:22.15,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}{\c&H0032D2FF&}millions{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.16,0:00:22.60,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}in {\c&H0032D2FF&}fuel{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.90,0:00:23.43,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}Even better
+Dialogue: 0,0:00:23.61,0:00:24.08,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}when cargo
+Dialogue: 0,0:00:24.09,0:00:24.52,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}loaded up
+Dialogue: 0,0:00:24.72,0:00:25.07,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}that {\c&H003838FF&}red{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.08,0:00:25.57,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}line sank
+Dialogue: 0,0:00:25.58,0:00:25.75,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}to the
+Dialogue: 0,0:00:25.76,0:00:26.11,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}waves
+Dialogue: 0,0:00:26.28,0:00:26.60,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}instantly
+Dialogue: 0,0:00:26.61,0:00:26.93,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}warning
+Dialogue: 0,0:00:26.95,0:00:27.32,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}captains
+Dialogue: 0,0:00:27.33,0:00:27.67,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}before a
+Dialogue: 0,0:00:27.68,0:00:27.95,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}ship
+Dialogue: 0,0:00:27.96,0:00:28.41,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}{\c&H003838FF&}overloaded{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.71,0:00:29.06,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}That's why
+Dialogue: 0,0:00:29.07,0:00:29.50,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}every ship
+Dialogue: 0,0:00:29.51,0:00:29.88,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}bottom is
+Dialogue: 0,0:00:29.89,0:00:30.17,Ricks,,0,0,0,,{\fscx90\fscy90\t(0,70,\fscx100\fscy100)}{\c&H003838FF&}red{\c&H00FFFFFF&}

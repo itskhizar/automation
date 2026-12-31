@@ -1,0 +1,90 @@
+{
+  "episode_id": "zackd-demo-01-airplane-window-hole",
+  "style": "Style #4 — Zack D. Films 3D Micro-Explainer (100% Pure Code: Three.js r188 PBR + edge-tts + Procedural Foley SFX + FFmpeg)",
+  "reference_benchmark": "https://www.youtube.com/shorts/l6wc3_g3phc",
+  "target_market": "usa",
+  "publishing_mode": "manual_native_upload_only",
+  "video_specs": {
+    "file": "Why_Every_Airplane_Window_Has_A_Tiny_Hole_1080p.mp4",
+    "thumbnail": "thumbnail_9x16.png",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "fps": 24,
+    "duration_seconds": 30.0,
+    "loudness_lufs": -14.0,
+    "voice": "en-US-AndrewNeural (+14% rate)"
+  },
+  "keyword_strategy": {
+    "primary_keyword": "why do airplane windows have a tiny hole",
+    "secondary_keywords": [
+      "airplane window hole explained",
+      "airplane window breather hole purpose",
+      "how airplane windows work",
+      "3d animation aviation facts"
+    ],
+    "spoken_in_first_3_seconds": true,
+    "autocomplete_verified": true
+  },
+  "youtube_shorts": {
+    "title": "Why Every Airplane Window Has A Tiny Hole ✈️",
+    "title_char_count": 45,
+    "description": "Ever wondered why airplane windows have a tiny hole at the bottom? This 3D cutaway reveals how the breather hole equalizes cabin pressure at 36,000 feet, protects passengers if the outer pane cracks mid-flight, and stops mid-air frost and fogging.\n\nSubscribe for daily 3D engineering secrets & how everyday things really work!\n\n#airplane #aviation #sciencefacts #3danimation #shorts",
+    "tags": [
+      "why do airplane windows have a tiny hole",
+      "airplane window hole explained",
+      "airplane window hole purpose",
+      "airplane window breather hole",
+      "how airplane windows work",
+      "why do plane windows have holes",
+      "airplane window safety",
+      "what happens if airplane window cracks",
+      "airplane facts 3d animation",
+      "aviation engineering explained",
+      "3d cutaway animation",
+      "how things work 3d",
+      "science facts shorts",
+      "airplane secrets",
+      "zack d films style"
+    ],
+    "tags_csv_for_studio": "why do airplane windows have a tiny hole, airplane window hole explained, airplane window hole purpose, airplane window breather hole, how airplane windows work, why do plane windows have holes, airplane window safety, what happens if airplane window cracks, airplane facts 3d animation, aviation engineering explained, 3d cutaway animation, how things work 3d, science facts shorts, airplane secrets, zack d films style",
+    "tags_total_chars": 458,
+    "category_id": "28",
+    "category_name": "Science & Technology",
+    "language": "English (United States)",
+    "made_for_kids": false,
+    "pinned_comment": "Wait — did you actually know airplane windows have THREE separate panes?! 🤯✈️ What everyday engineering mystery should we slice open in 3D next?",
+    "best_usa_upload_window": {
+      "usa_est": "4:30 PM – 6:30 PM EST (Fri–Sat strongest)",
+      "usa_pt": "1:30 PM – 3:30 PM PT",
+      "pkt_equivalent": "2:30 AM – 4:30 AM PKT"
+    }
+  },
+  "tiktok": {
+    "caption": "Why every airplane window has that tiny hole at the bottom ✈️🤯 Watch what happens in 3D if the outer pane cracks at 36,000 feet! #aviation #airplanefacts #3danimation #sciencefacts #howthingswork",
+    "hashtags": [
+      "#aviation",
+      "#airplanefacts",
+      "#3danimation",
+      "#sciencefacts",
+      "#howthingswork"
+    ],
+    "best_usa_upload_window": "6:00 PM – 11:00 PM EST (US SIM/account) | 6:00 PM – 11:00 PM PKT (PK account)"
+  },
+  "facebook_reels": {
+    "caption": "Why every airplane window has a tiny hole at the bottom — explained in 30 seconds.\n\nThat 1.5mm breather hole keeps cabin pressure on the outer pane so the middle pane stays safe as your backup shield at 36,000 feet.\n\nDid you know plane windows actually have three separate layers?\n\n#AviationFacts #HowThingsWork #ScienceExplained",
+    "hashtags": [
+      "#AviationFacts",
+      "#HowThingsWork",
+      "#ScienceExplained"
+    ],
+    "best_usa_upload_window": "8:00 AM – 12:00 PM EST (6:00 PM – 10:00 PM PKT — hits USA morning + South Asia evening simultaneously!)"
+  },
+  "aeo_geo_summary": {
+    "direct_answer": "An airplane window's tiny hole (called a bleed hole or breather hole) is drilled into the middle pane of a three-pane acrylic assembly. It equalizes cabin air pressure between the inner cavity and middle chamber so the strong outer pane absorbs the full pressure difference at 36,000 feet, preserving the middle pane as an intact fail-safe backup while also venting moisture to prevent fog and frost.",
+    "key_facts": [
+      "Commercial airplane windows consist of 3 acrylic panes: outer structural pane, middle fail-safe pane with a ~1.5mm breather hole, and inner scratch pane.",
+      "At 36,000 feet cruising altitude, exterior air pressure drops near 3.3 PSI (-55°C) while the cabin stays pressurized near 11.8 PSI (+22°C).",
+      "If the outer pane ever fractures mid-flight, the middle pane takes over the pressure load immediately to keep passengers safe."
+    ]
+  }
+}

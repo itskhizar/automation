@@ -3,6 +3,7 @@ node_modules/
 tools/
 **/__pycache__/
 **/_work/
+**/_chunks/
 *.mp4
 *.mov
 *.webm
@@ -11,4 +12,8 @@ tools/
 *.m4a
 **/qa_frames/
 **/qa_preview/
+**/qa_v*/
+**/qa_snapshots/
+**/reference/
+*.info.json
 .env

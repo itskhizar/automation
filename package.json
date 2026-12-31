@@ -12,5 +12,8 @@
   "type": "commonjs",
   "dependencies": {
     "hyperframes": "^0.10.76"
+  },
+  "devDependencies": {
+    "three": "^0.188.0"
   }
 }
