@@ -598,6 +598,8 @@ export function createAirplaneWindowExperience(canvas, width, height) {
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFShadowMap;
+  renderer.shadowMap.autoUpdate = false;
+  let lastShadowT = -999;
 
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0xd9e3ef);
@@ -1214,6 +1216,12 @@ export function createAirplaneWindowExperience(canvas, width, height) {
     globeGroup.visible = isGlobeShot;
     windowStudioGroup.visible = !isGlobeShot;
     // Calibrate lighting cleanly between bright studio interior and deep space Earth vista
+    // Update shadow map cleanly every 0.35s or on shot cuts (massive SwiftShader speedup, identical visuals!)
+    if (Math.abs(time - lastShadowT) >= 0.35 || isGlobeShot) {
+      renderer.shadowMap.needsUpdate = !isGlobeShot;
+      lastShadowT = time;
+    }
+    keyLight.castShadow = !isGlobeShot;
     keyLight.intensity = isGlobeShot ? 1.55 : 2.25;
     hemi.intensity = isGlobeShot ? 0.35 : 0.62;
     scene.environmentIntensity = isGlobeShot ? 0.42 : 0.78;

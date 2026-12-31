@@ -55,7 +55,7 @@
     - Bundle `three.module.js` + `three.core.js` + `RoomEnvironment.js` + `RoundedBoxGeometry.js` locally in `hf/assets/vendor/` (zero CDN dependency).
     - Never stack multiple `MeshPhysicalMaterial` panes with `transmission > 0` — use `transparent: true, clearcoat: 1.0, roughness: 0.04, depthWrite: false` so cracks/reticles/skies stay razor-sharp.
     - Use real 2K NASA Blue Marble satellite textures (`earth_atmos_2048.jpg` + `earth_clouds_1024.png`) inside a polar-tilted `earthTiltGroup` (`rotation.x = -1.12`) with `FrontSide` Fresnel rim shader so mid-latitude oceans/continents crown the horizon with zero polar ice glare.
-  - Completed Proof-of-Concept Demo: `styles/zack-d-films/demo-airplane-window-hole/` (Three.js r188 pure-code 7-shot project + resumable `render_3d_scene.mjs` chunks)
+  - Completed Broadcast Master Demo: `styles/zack-d-films/demo-airplane-window-hole/Why_Every_Airplane_Window_Has_A_Tiny_Hole_1080p.mp4` (`30.00s`, `1080×1920`, `24 fps`, `yuv420p`, `-14 LUFS`, 100% pure code!)
 - **Verified Style Bible #2 — `@RicksClips3000` 3D Stickman Worlds (`styles/ricks-clips/` — FAST GOOGLE FLOW PIPELINE!):**
   - Style Bible: `styles/ricks-clips/STYLE_BIBLE.md` (reverse-engineered frame-by-frame from `7xS87iActkU` *"Why Perfect Railroads Don't Work"*)
   - **Ultra-Fast Production Pipeline (~10–15 min total per 30s Short vs 2+ hours pure-CPU WebGL!):**

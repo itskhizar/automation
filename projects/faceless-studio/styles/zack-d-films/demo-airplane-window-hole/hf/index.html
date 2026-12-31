@@ -375,10 +375,11 @@
         updateOverlays(t);
       }
 
-      // ---- ULTRA-FAST NATIVE 1080x1920 CANVAS COMPOSITOR (skips slow Chromium CDP screenshot stall!) ----
+      // ---- ULTRA-FAST COMPOSITOR (supports ?compScale=0.5 for 4x faster SwiftShader + JPEG encode!) ----
+      const compScale = Math.max(0.5, Math.min(1.0, Number(urlParams.get("compScale") || "1") || 1));
       const compCanvas = document.createElement("canvas");
-      compCanvas.width = 1080;
-      compCanvas.height = 1920;
+      compCanvas.width = Math.round(1080 * compScale);
+      compCanvas.height = Math.round(1920 * compScale);
       const ctx = compCanvas.getContext("2d");
 
       function drawRoundRect(c, x, y, w, h, r) {
@@ -421,6 +422,7 @@
         experience.renderAt(t);
 
         ctx.save();
+        ctx.scale(compScale, compScale);
         ctx.imageSmoothingEnabled = true;
         ctx.imageSmoothingQuality = "high";
         ctx.drawImage(canvas, 0, 0, 1080, 1920);

@@ -20,7 +20,7 @@ import { spawn } from "node:child_process";
 import puppeteer from "puppeteer-core";
 
 function parseArgs(argv) {
-  const out = { width: 1080, height: 1920, fps: 24, duration: 30, scale: 1, "gl-scale": 0.5, "chunk-sec": 5 };
+  const out = { width: 1080, height: 1920, fps: 24, duration: 30, scale: 1, "gl-scale": 0.5, "comp-scale": 1, "chunk-sec": 5 };
   for (let i = 2; i < argv.length; i++) {
     const k = argv[i];
     if (k.startsWith("--")) {
@@ -40,6 +40,7 @@ function parseArgs(argv) {
   out.duration = Number(out.duration);
   out.scale = Number(out.scale);
   out.glScale = Number(out["gl-scale"]);
+  out.compScale = Number(out["comp-scale"]);
   out.chunkSec = Number(out["chunk-sec"]);
   return out;
 }
@@ -93,7 +94,7 @@ function findChrome() {
 }
 
 async function bootSession(baseUrl, args) {
-  const url = `${baseUrl}?glScale=${args.glScale}`;
+  const url = `${baseUrl}?glScale=${args.glScale}&compScale=${args.compScale}`;
   const browser = await puppeteer.launch({
     executablePath: findChrome(),
     headless: "new",
@@ -236,8 +237,8 @@ async function main() {
         "-framerate", String(args.fps),
         "-i", "-",
       ];
-      if (!session.hasFastCapture && args.scale !== 1) {
-        ffArgs.push("-vf", `scale=${args.width}:${args.height}:flags=lanczos,unsharp=3:3:0.30:3:3:0.0`);
+      if ((!session.hasFastCapture && args.scale !== 1) || (session.hasFastCapture && args.compScale !== 1)) {
+        ffArgs.push("-vf", `scale=${args.width}:${args.height}:flags=lanczos,unsharp=3:3:0.35:3:3:0.0`);
       }
       ffArgs.push(
         "-c:v", "libx264",
